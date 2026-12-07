@@ -1,0 +1,208 @@
+{
+  "captured_utc": "2026-12-07T23:48:42.488959+00:00",
+  "origin": "https://aiforpurepublicuse.ai/",
+  "kind": "Recovered public homepage and directly referenced static resources. Not an authoritative server-source checkout.",
+  "git_remote_baseline": "e14a165637414903e01c5945319834f31b3077c5",
+  "files": [
+    {
+      "url": "https://aiforpurepublicuse.ai/",
+      "file": "index.html",
+      "bytes": 40242,
+      "sha256": "3b1680b959709f6bfbec01ef06e84f51ef5d067272d205a9f5fc4044d1329307",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "no-cache"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/accomplishments.css?v=1",
+      "file": "accomplishments.css",
+      "bytes": 10216,
+      "sha256": "a9af71001df7e36aecafb55bf624f9ca55ffa68046350a6b697ce9b84608283b",
+      "headers": {
+        "Content-Type": "text/css; charset=utf-8",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:41 GMT"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/agent.css?v=2",
+      "file": "agent.css",
+      "bytes": 6073,
+      "sha256": "4c9e97ceb6f122b7eec0e85c9dc24cecf8d7422d290175fab798a562fad616d8",
+      "headers": {
+        "Content-Type": "text/css; charset=utf-8",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:42 GMT"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/app.js?v=accomplishments-2",
+      "file": "app.js",
+      "bytes": 5204,
+      "sha256": "b665ddd8bba0ff9d24e53a2ae9a98cecd14a6d6fc9d9b0d41ca67453245028dd",
+      "headers": {
+        "Content-Type": "text/javascript; charset=utf-8",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:41 GMT"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/assets/command-energy-portal.png",
+      "file": "assets/command-energy-portal.png",
+      "bytes": 2265386,
+      "sha256": "c23684fb531c67a7fe6b31739a29fc16831cf1b9ceea882e1002a36ca9ae5fb8",
+      "headers": {
+        "Content-Type": "image/png",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:42 GMT"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/assets/media/ai-public-use-long-v2-kokoro-poster.jpg",
+      "file": "assets/media/ai-public-use-long-v2-kokoro-poster.jpg",
+      "bytes": 103728,
+      "sha256": "a7ca47383bd7fd8f5e068a64e90273497450a35603147625cf7fa2bb77c3fd73",
+      "headers": {
+        "Content-Type": "image/jpeg",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:42 GMT"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/assets/media/ai-public-use-short-v2-kokoro-poster.jpg",
+      "file": "assets/media/ai-public-use-short-v2-kokoro-poster.jpg",
+      "bytes": 87156,
+      "sha256": "0cbed491509e83d8c34b1b61eebaf92d7df61f80166eaf99dcd4f26396a14392",
+      "headers": {
+        "Content-Type": "image/jpeg",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:42 GMT"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/assets/media/team-conversation-10min-poster.jpg",
+      "file": "assets/media/team-conversation-10min-poster.jpg",
+      "bytes": 43151,
+      "sha256": "83c393c7bd7b41a3bfb45e8ff100897a07b2e7f012d77406c3c0b65cdc900c65",
+      "headers": {
+        "Content-Type": "image/jpeg",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:42 GMT"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/assets/media/team-conversation-3min-poster.jpg",
+      "file": "assets/media/team-conversation-3min-poster.jpg",
+      "bytes": 65730,
+      "sha256": "c84b1742e2f6de9659aaba038400663b7f9e356cb9b93af271a6b0c6cc0faab9",
+      "headers": {
+        "Content-Type": "image/jpeg",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:42 GMT"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/shared-agent-session.js?v=1",
+      "file": "shared-agent-session.js",
+      "bytes": 2709,
+      "sha256": "d087621510a1f5e0c889bb030e34c573eadf00bb0f458983b3f650023241b4aa",
+      "headers": {
+        "Content-Type": "text/javascript; charset=utf-8",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:42 GMT"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/shared-agent-voice.js?v=1",
+      "file": "shared-agent-voice.js",
+      "bytes": 4294,
+      "sha256": "387dafe3f7efd8bffa565aa121c9d7cc3faa1c751bc3c823dfc8d00aca79336a",
+      "headers": {
+        "Content-Type": "text/javascript; charset=utf-8",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:42 GMT"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/styles.css?v=contact-20261002",
+      "file": "styles.css",
+      "bytes": 22423,
+      "sha256": "52f25ddb98167850bf0d73c0c83cd65210eae0cdff06da11c046bfbd8ffc3e49",
+      "headers": {
+        "Content-Type": "text/css; charset=utf-8",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:42 GMT"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/tara/tara-inline.css?v=1",
+      "file": "tara/tara-inline.css",
+      "bytes": 2088,
+      "sha256": "0c4190ec33fe05d3aacd85c78446dd2b765ddb2fe43f00705cf28f51e2df7387",
+      "headers": {
+        "Content-Type": "text/css; charset=utf-8",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:42 GMT"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/tara/tara-public-host.css?v=sturdy-20261204-r1",
+      "file": "tara/tara-public-host.css",
+      "bytes": 355,
+      "sha256": "31cde6fd42e6c07fa580259fbd3dbcdc0a5a97cbe4c3b614d44bbd187b3507df",
+      "headers": {
+        "Content-Type": "text/css; charset=utf-8",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:42 GMT"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/tara/tara-public-host.js?v=sturdy-20261204-r1",
+      "file": "tara/tara-public-host.js",
+      "bytes": 2844,
+      "sha256": "79062227ad4303909bd0c5fd4df2e88c089b0ef635587c89d71dc5295663eb2e",
+      "headers": {
+        "Content-Type": "text/javascript; charset=utf-8",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:42 GMT"
+      }
+    },
+    {
+      "url": "https://aiforpurepublicuse.ai/tara/tara-voice-r5.css?v=voice-r5",
+      "file": "tara/tara-voice-r5.css",
+      "bytes": 2465,
+      "sha256": "a7d426620463fa6ac01433a04ced072f64d3f41b57b12e269c7cebde79de8af3",
+      "headers": {
+        "Content-Type": "text/css; charset=utf-8",
+        "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' http://127.0.0.1:8790; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "max-age=14400",
+        "Last-Modified": "Mon, 07 Dec 2026 23:48:42 GMT"
+      }
+    }
+  ],
+  "existing_media_urls_preserved_in_place": [
+    "https://aiforpurepublicuse.ai/assets/media/ai-public-use-short-v2-kokoro.mp4",
+    "https://aiforpurepublicuse.ai/assets/media/ai-public-use-short-v2-kokoro.vtt",
+    "https://aiforpurepublicuse.ai/assets/media/ai-public-use-long-v2-kokoro.mp4",
+    "https://aiforpurepublicuse.ai/assets/media/ai-public-use-long-v2-kokoro.vtt",
+    "https://aiforpurepublicuse.ai/assets/media/team-conversation-10min.mp4",
+    "https://aiforpurepublicuse.ai/assets/media/team-conversation-3min.mp4"
+  ],
+  "excluded": "Backend code, owner data, runtime credentials, APIs, Cloudflare-generated scripts, and unrelated site pages were not recovered or changed."
+}
