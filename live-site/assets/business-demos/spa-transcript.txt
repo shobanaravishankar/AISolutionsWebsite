@@ -1,0 +1,66 @@
+Salon & spa — A calmer front desk
+
+Illustrative workflow. Fictional data, synthetic voices and simulated actions. Not a recording of deployed integrations.
+
+The treatment room stays calm
+Narrator: A therapist is with a client when the phone rings. A receptionist is helping someone at the desk. In this illustrative spa workflow, the AI handles routine questions and follows a booking through reminders and a courteous late-arrival check. Willow Spa and its clients are fictional.
+
+Help me choose
+Customer: Hi, I have a busy week and would love something relaxing. I have about an hour. Would a massage or a facial make more sense?
+
+A useful first question
+AI assistant: Both can fit. A Swedish massage focuses on full-body relaxation, while a facial focuses on your skin. Would you prefer a body treatment or something for your face?
+
+A treatment that fits
+Customer: A body treatment sounds good. What is the difference between Swedish and deep tissue? I do not want very firm pressure.
+
+Clear service guidance
+AI assistant: Swedish massage uses flowing strokes with light to medium pressure. Deep tissue is more focused and firmer. Based on the gentler treatment you described, Swedish sounds like the closer fit. Would you like the available times?
+
+Price and availability
+Customer: Yes, please. How much is sixty minutes, and is there a time tomorrow afternoon? I would prefer around two.
+
+Read a connected calendar
+AI assistant: In this sample menu it is eighty-five dollars. The demonstration calendar has two o'clock and three thirty available. Which would you like? I will check again before confirming it.
+
+Confirm the details
+Customer: Two o'clock, please. My name is Jamie. Can you send me a reminder so I do not forget?
+
+Confirm only after saving
+AI assistant: Your sixty-minute Swedish massage is confirmed for tomorrow at two. May we use your number for appointment reminders and a brief call if you are running late? You can decline those updates.
+
+Respect the client's preference
+Customer: Yes, reminders and a call about that appointment are fine. Where should I go when I arrive?
+
+Make arrival easy
+AI assistant: Come to the reception desk at Willow Spa. Your confirmation includes the location link and arrival instructions. Please use the rescheduling link or contact the spa if your plans change.
+
+Before the appointment
+Narrator: The demonstration jumps to the reminder window chosen by the spa. The message uses the confirmed appointment details. If the client has cancelled, rescheduled, or opted out, the old reminder is suppressed rather than sent anyway.
+
+A concise reminder
+AI assistant: Hi Jamie, a reminder about your sixty-minute Swedish massage tomorrow at two at Willow Spa. Please reply if you need help, or use your confirmation link to request a change.
+
+Five minutes after the start
+Narrator: The next scene is five minutes after the appointment start. The client is not marked as arrived. The assistant checks the front desk's status before sending a polite message. A stale check-in status should not trigger an unnecessary call.
+
+A considerate late text
+AI assistant: Hi Jamie, we are looking forward to seeing you at Willow Spa. Your appointment was at two. Are you on your way? Please let us know your expected arrival time.
+
+Another five minutes pass
+Narrator: There is still no reply five minutes later, and the client has not arrived. Under the contact preference in this example, the assistant makes one call. It does not keep calling indefinitely or promise an appointment extension without staff approval.
+
+Ask, then inform the team
+AI assistant: Hi Jamie, this is Willow Spa's AI assistant checking on your appointment. Are you still able to come? I can pass your expected arrival time to the front desk.
+
+A useful answer
+Customer: I am parking now. I will be inside in about three minutes. Sorry for the delay.
+
+Staff keep the final say
+AI assistant: Thank you. I have let reception know, and I will stop the reminders. The team will confirm how much treatment time is available when you arrive.
+
+The service behind the voice
+Narrator: The useful work continues beyond the conversation: approved answers, a saved booking, a reminder, a checked arrival status, and a clear staff update. A trial can measure reception time, booking accuracy, and missed appointments. It complements the booking tools the spa chooses to keep, wherever supported connections are available.
+
+Try one job first
+Narrator: Ask AI for Pure Public Use about a one-to-two-week trial of a clearly defined reception role. The integration and contact rules are agreed with the business first. Then decide whether the observed value makes it a good fit.

@@ -1,0 +1,60 @@
+Legal services — More preparation. Less chasing.
+
+Illustrative workflow. Fictional data, synthetic voices and simulated actions. Not a recording of deployed integrations.
+
+The work surrounding a case
+Narrator: A small law firm spends time answering routine status questions, chasing documents, and turning scattered notes into something a lawyer can use. This illustrative workflow follows one client from a phone call to a review-ready file. Oakbridge Legal and every document in this story are fictional.
+
+An existing client calls
+Customer: Hi, this is Taylor. I sent some documents yesterday about my lease. Can you tell me whether the lawyer received them and what else you need?
+
+Verify before sharing
+AI assistant: I can help with that. Please complete the firm's secure verification step first. Once you are verified, I can check the information this assistant is authorized to access for your matter.
+
+The right file, with permission
+Narrator: The demonstration shows verification completed. Only then does the assistant retrieve the permitted matter record. It uses that record and approved staff updates, rather than assuming a familiar name or telephone number proves the caller's identity.
+
+A practical status answer
+AI assistant: I can see the lease and the photos you uploaded. The intake checklist still needs the notice you mentioned and the date you received it. Would you like the secure upload link?
+
+Make the next step easy
+Customer: Yes. The notice is a picture on my phone. Is that enough, and do I need to send all the pages of the lease again?
+
+Explain the upload clearly
+AI assistant: A clear image of every page of the notice is useful. Keep the edges visible and include the reverse side if it has text. Your lease is already received, so there is no need to resend it unless the team asks.
+
+From an image to usable information
+Narrator: After the fictional notice arrives, the assistant extracts readable text, document dates, and named parties. Each extracted fact links back to its source page. An unclear date is flagged for confirmation. It is not silently filled in or treated as a reliable deadline.
+
+Check the uncertain detail
+AI assistant: The date on the second page is difficult to read. Could you upload a clearer image or tell the team what it says? I have marked it as unconfirmed in the file.
+
+A question for the lawyer
+Customer: Does this mean I have a strong case? Can you tell me what I should do about the notice?
+
+Keep the lawyer involved
+AI assistant: Your lawyer needs to assess that. I can organize the documents and send your question to the team. I can also help arrange a discussion using the firm's approved scheduling process.
+
+Prepare the work for review
+Narrator: On the staff side, the assistant prepares a factual chronology, a list of missing information, and a draft acknowledgement using the firm's template. The document is marked draft. Extracted facts remain traceable to the original files so the reviewer can check them quickly.
+
+A focused drafting request
+Lawyer: Prepare a short acknowledgement that we received the lease and photos. List the notice as still needing a clearer second page. Do not advise the client on the merits or send the draft yet.
+
+Deliver an editable draft
+AI assistant: The draft is ready for your review. It confirms the received documents, requests a clearer notice image, and includes the client's question for discussion. Nothing has been sent to the client.
+
+Approval is a real step
+Narrator: The lawyer checks the facts, changes the wording, and approves the final message. In this illustrated workflow, a connected delivery service returns a receipt before the matter record says sent. If delivery fails, the team sees an exception rather than a false success.
+
+A different type of caller
+Customer: Hello, I am a new client. Can I explain what happened and book a consultation?
+
+A careful new-client intake
+AI assistant: I can collect the basic information the firm requests and pass it to the intake team. They will confirm whether the firm can assist before a consultation or representation is agreed.
+
+A measurable role
+Narrator: The trial measures completed intake packages, preparation time, document accuracy, and the amount of correction the lawyer needs. It should make the surrounding administration easier while the firm's professionals retain judgment, client acceptance, and final approval.
+
+A practical first trial
+Narrator: Ask AI for Pure Public Use about a one-to-two-week trial on one intake or document-preparation workflow. Use agreed permissions, templates, and review steps. Evaluate the work with the team before expanding the role.

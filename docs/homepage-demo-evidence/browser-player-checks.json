@@ -1,0 +1,117 @@
+[
+  {
+    "id": "restaurant",
+    "duration": 300,
+    "started": true,
+    "pause": true,
+    "seekFrom": 4.694713,
+    "seekTo": 7.694713,
+    "resumed": true,
+    "endTime": 300,
+    "ended": true
+  },
+  {
+    "id": "spa",
+    "start": {
+      "duration": 300,
+      "height": 720,
+      "muted": false,
+      "paused": false,
+      "readyState": 4,
+      "width": 1280
+    },
+    "pause": {
+      "paused": true,
+      "time": 0.331627
+    },
+    "seek": {
+      "time": 3.331627
+    },
+    "resume": {
+      "paused": false
+    },
+    "end": {
+      "ended": true,
+      "paused": true,
+      "time": 300
+    }
+  },
+  {
+    "id": "legal",
+    "start": {
+      "duration": 300,
+      "height": 720,
+      "muted": false,
+      "paused": false,
+      "readyState": 4,
+      "width": 1280
+    },
+    "pause": {
+      "paused": true,
+      "time": 0.367643
+    },
+    "seek": {
+      "time": 3.367643
+    },
+    "resume": {
+      "paused": false
+    },
+    "end": {
+      "ended": true,
+      "paused": true,
+      "time": 300
+    }
+  },
+  {
+    "id": "finance",
+    "start": {
+      "duration": 300,
+      "height": 720,
+      "muted": false,
+      "paused": false,
+      "readyState": 4,
+      "width": 1280
+    },
+    "pause": {
+      "paused": true,
+      "time": 0.193203
+    },
+    "seek": {
+      "time": 3.193203
+    },
+    "resume": {
+      "paused": false
+    },
+    "end": {
+      "ended": true,
+      "paused": true,
+      "time": 300
+    }
+  },
+  {
+    "id": "marketing",
+    "start": {
+      "duration": 300,
+      "height": 720,
+      "muted": false,
+      "paused": false,
+      "readyState": 4,
+      "width": 1280
+    },
+    "pause": {
+      "paused": true,
+      "time": 0.26317
+    },
+    "seek": {
+      "time": 3.26317
+    },
+    "resume": {
+      "paused": false
+    },
+    "end": {
+      "ended": true,
+      "paused": true,
+      "time": 300
+    }
+  }
+]

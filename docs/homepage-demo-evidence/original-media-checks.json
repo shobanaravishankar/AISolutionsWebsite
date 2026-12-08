@@ -1,0 +1,37 @@
+[
+  {
+    "file": "01_restaurant_AI_Staff_Demo.mp4",
+    "decode": "passed",
+    "mean_volume_db": -21.0,
+    "peak_volume_db": -0.4,
+    "bytes": 5963146
+  },
+  {
+    "file": "02_spa_AI_Staff_Demo.mp4",
+    "decode": "passed",
+    "mean_volume_db": -20.9,
+    "peak_volume_db": -0.4,
+    "bytes": 5640970
+  },
+  {
+    "file": "03_legal_AI_Staff_Demo.mp4",
+    "decode": "passed",
+    "mean_volume_db": -21.1,
+    "peak_volume_db": -0.4,
+    "bytes": 5785650
+  },
+  {
+    "file": "04_finance_AI_Staff_Demo.mp4",
+    "decode": "passed",
+    "mean_volume_db": -21.1,
+    "peak_volume_db": -0.4,
+    "bytes": 5926087
+  },
+  {
+    "file": "05_marketing_AI_Staff_Demo.mp4",
+    "decode": "passed",
+    "mean_volume_db": -20.8,
+    "peak_volume_db": -0.4,
+    "bytes": 6166047
+  }
+]
