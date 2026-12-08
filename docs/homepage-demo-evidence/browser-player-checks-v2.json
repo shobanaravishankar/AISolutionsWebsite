@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "players": [
+    {
+      "caption": "http://127.0.0.1:8771/assets/business-demos/restaurant-animated-v2.vtt",
+      "duration": 300,
+      "ended": true,
+      "error": null,
+      "id": "restaurant",
+      "source": "http://127.0.0.1:8771/assets/business-demos/restaurant-animated-v2.mp4",
+      "start_pause_seek_resume": "passed"
+    },
+    {
+      "id": "spa",
+      "caption": "http://127.0.0.1:8771/assets/business-demos/spa-animated-v2.vtt",
+      "duration": 300,
+      "ended": true,
+      "error": null,
+      "source": "http://127.0.0.1:8771/assets/business-demos/spa-animated-v2.mp4",
+      "start_pause_seek_resume": "passed"
+    },
+    {
+      "id": "legal",
+      "caption": "http://127.0.0.1:8771/assets/business-demos/legal-animated-v2.vtt",
+      "duration": 300,
+      "ended": true,
+      "error": null,
+      "source": "http://127.0.0.1:8771/assets/business-demos/legal-animated-v2.mp4",
+      "start_pause_seek_resume": "passed"
+    },
+    {
+      "id": "finance",
+      "caption": "http://127.0.0.1:8771/assets/business-demos/finance-animated-v2.vtt",
+      "duration": 300,
+      "ended": true,
+      "error": null,
+      "source": "http://127.0.0.1:8771/assets/business-demos/finance-animated-v2.mp4",
+      "start_pause_seek_resume": "passed"
+    },
+    {
+      "id": "marketing",
+      "caption": "http://127.0.0.1:8771/assets/business-demos/marketing-animated-v2.vtt",
+      "duration": 300,
+      "ended": true,
+      "error": null,
+      "source": "http://127.0.0.1:8771/assets/business-demos/marketing-animated-v2.mp4",
+      "start_pause_seek_resume": "passed"
+    }
+  ],
+  "cleanup": {
+    "dialogFits": true,
+    "source": "http://127.0.0.1:8771/assets/business-demos/restaurant-animated-v2.mp4",
+    "videoFits": true,
+    "viewport": {
+      "height": 575,
+      "width": 1280
+    },
+    "cleanup": {
+      "closed": true,
+      "focusedDemo": "restaurant",
+      "paused": true
+    },
+    "testedViewport": "Desktop viewport remained active; earlier five-breakpoint layout results still apply to unchanged CSS."
+  },
+  "notes": [
+    "All media interactions used native player keyboard controls.",
+    "Browser extension mutes automation tabs; independent speaker listening was not certified.",
+    "New mobile viewport override did not apply; prior 320/390/768/1024/1440 layout results cover unchanged CSS."
+  ]
+}

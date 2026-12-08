@@ -1,0 +1,67 @@
+[
+  {
+    "id": "restaurant",
+    "file": "restaurant-animated-v2.mp4",
+    "duration": "00:05:00.00",
+    "decode": "passed",
+    "video": "H.264 1280x720 24fps",
+    "audio": "AAC stereo-compatible mono",
+    "mean_volume_db": -22.0,
+    "peak_volume_db": -1.0,
+    "fast_start": true,
+    "bytes": 11765865,
+    "sha256": "686bf927600d2cc8098d80321683554f8aaeaebadef4ed4ab4838de99e572150"
+  },
+  {
+    "id": "spa",
+    "file": "spa-animated-v2.mp4",
+    "duration": "00:05:00.00",
+    "decode": "passed",
+    "video": "H.264 1280x720 24fps",
+    "audio": "AAC stereo-compatible mono",
+    "mean_volume_db": -22.1,
+    "peak_volume_db": -2.4,
+    "fast_start": true,
+    "bytes": 11285938,
+    "sha256": "571f60ae3847310c252f9a1a978252dfaee0e1a61c6fdb83170d82a0528124fc"
+  },
+  {
+    "id": "legal",
+    "file": "legal-animated-v2.mp4",
+    "duration": "00:05:00.00",
+    "decode": "passed",
+    "video": "H.264 1280x720 24fps",
+    "audio": "AAC stereo-compatible mono",
+    "mean_volume_db": -22.4,
+    "peak_volume_db": -1.6,
+    "fast_start": true,
+    "bytes": 10950453,
+    "sha256": "38de8e3421e648a7bdec5d1a41659c49c700c4185095066c6d58bfe61c7aaad3"
+  },
+  {
+    "id": "finance",
+    "file": "finance-animated-v2.mp4",
+    "duration": "00:05:00.00",
+    "decode": "passed",
+    "video": "H.264 1280x720 24fps",
+    "audio": "AAC stereo-compatible mono",
+    "mean_volume_db": -22.4,
+    "peak_volume_db": -1.7,
+    "fast_start": true,
+    "bytes": 10956944,
+    "sha256": "25a99b58f7eb5ddb0caad02578e0e4bddc37971aee387ed79a1023ed42d090ef"
+  },
+  {
+    "id": "marketing",
+    "file": "marketing-animated-v2.mp4",
+    "duration": "00:05:00.00",
+    "decode": "passed",
+    "video": "H.264 1280x720 24fps",
+    "audio": "AAC stereo-compatible mono",
+    "mean_volume_db": -21.8,
+    "peak_volume_db": -1.6,
+    "fast_start": true,
+    "bytes": 11424271,
+    "sha256": "f42b7a05c0a0434a9d76b269e783285371f149fb7e1699e0ba465d15390fe91b"
+  }
+]

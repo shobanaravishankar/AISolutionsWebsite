@@ -1,0 +1,204 @@
+WEBVTT
+
+NOTE Illustrative scenario; synthetic voices. Caption chunk timing is approximate.
+
+00:00:00.180 --> 00:00:04.304
+Narrator: A therapist is with a client when the phone rings. A
+
+00:00:04.304 --> 00:00:08.429
+Narrator: receptionist is helping someone at the desk. In this illustrative spa
+
+00:00:08.429 --> 00:00:12.553
+Narrator: workflow, the AI handles routine questions and follows a booking through
+
+00:00:12.553 --> 00:00:16.677
+Narrator: reminders and a courteous late-arrival check. Willow Spa and its clients
+
+00:00:16.677 --> 00:00:17.427
+Narrator: are fictional.
+
+00:00:20.296 --> 00:00:24.336
+Customer: Hi, I have a busy week and would love something relaxing.
+
+00:00:24.336 --> 00:00:28.376
+Customer: I have about an hour. Would a massage or a facial
+
+00:00:28.376 --> 00:00:29.478
+Customer: make more sense?
+
+00:00:32.347 --> 00:00:36.549
+AI assistant: Both can fit. A Swedish massage focuses on full-body relaxation, while
+
+00:00:36.549 --> 00:00:40.751
+AI assistant: a facial focuses on your skin. Would you prefer a body
+
+00:00:40.751 --> 00:00:43.043
+AI assistant: treatment or something for your face?
+
+00:00:45.913 --> 00:00:50.475
+Customer: A body treatment sounds good. What is the difference between Swedish
+
+00:00:50.475 --> 00:00:54.623
+Customer: and deep tissue? I do not want very firm pressure.
+
+00:00:57.493 --> 00:01:01.772
+AI assistant: Swedish massage uses flowing strokes with light to medium pressure. Deep
+
+00:01:01.772 --> 00:01:06.051
+AI assistant: tissue is more focused and firmer. Based on the gentler treatment
+
+00:01:06.051 --> 00:01:10.330
+AI assistant: you described, Swedish sounds like the closer fit. Would you like
+
+00:01:10.330 --> 00:01:11.497
+AI assistant: the available times?
+
+00:01:14.366 --> 00:01:19.334
+Customer: Yes, please. How much is sixty minutes, and is there a
+
+00:01:19.334 --> 00:01:22.947
+Customer: time tomorrow afternoon? I would prefer around two.
+
+00:01:25.816 --> 00:01:30.271
+AI assistant: In this sample menu it is eighty-five dollars. The demonstration calendar
+
+00:01:30.271 --> 00:01:34.727
+AI assistant: has two o'clock and three thirty available. Which would you like?
+
+00:01:34.727 --> 00:01:37.562
+AI assistant: I will check again before confirming it.
+
+00:01:40.431 --> 00:01:44.934
+Customer: Two o'clock, please. My name is Jamie. Can you send me
+
+00:01:44.934 --> 00:01:47.800
+Customer: a reminder so I do not forget?
+
+00:01:50.669 --> 00:01:54.415
+AI assistant: Your sixty-minute Swedish massage is confirmed for tomorrow at two. May
+
+00:01:54.415 --> 00:01:58.160
+AI assistant: we use your number for appointment reminders and a brief call
+
+00:01:58.160 --> 00:02:01.565
+AI assistant: if you are running late? You can decline those updates.
+
+00:02:04.434 --> 00:02:08.558
+Customer: Yes, reminders and a call about that appointment are fine. Where
+
+00:02:08.558 --> 00:02:10.808
+Customer: should I go when I arrive?
+
+00:02:13.678 --> 00:02:17.844
+AI assistant: Come to the reception desk at Willow Spa. Your confirmation includes
+
+00:02:17.844 --> 00:02:22.009
+AI assistant: the location link and arrival instructions. Please use the rescheduling link
+
+00:02:22.009 --> 00:02:25.039
+AI assistant: or contact the spa if your plans change.
+
+00:02:27.908 --> 00:02:32.226
+Narrator: The demonstration jumps to the reminder window chosen by the spa.
+
+00:02:32.226 --> 00:02:36.544
+Narrator: The message uses the confirmed appointment details. If the client has
+
+00:02:36.544 --> 00:02:40.861
+Narrator: cancelled, rescheduled, or opted out, the old reminder is suppressed rather
+
+00:02:40.861 --> 00:02:42.039
+Narrator: than sent anyway.
+
+00:02:44.908 --> 00:02:48.737
+AI assistant: Hi Jamie, a reminder about your sixty-minute Swedish massage tomorrow at
+
+00:02:48.737 --> 00:02:52.567
+AI assistant: two at Willow Spa. Please reply if you need help, or
+
+00:02:52.567 --> 00:02:55.352
+AI assistant: use your confirmation link to request a change.
+
+00:02:58.221 --> 00:03:02.430
+Narrator: The next scene is five minutes after the appointment start. The
+
+00:03:02.430 --> 00:03:06.640
+Narrator: client is not marked as arrived. The assistant checks the front
+
+00:03:06.640 --> 00:03:10.849
+Narrator: desk's status before sending a polite message. A stale check-in status
+
+00:03:10.849 --> 00:03:13.145
+Narrator: should not trigger an unnecessary call.
+
+00:03:16.015 --> 00:03:19.914
+AI assistant: Hi Jamie, we are looking forward to seeing you at Willow
+
+00:03:19.914 --> 00:03:23.813
+AI assistant: Spa. Your appointment was at two. Are you on your way?
+
+00:03:23.813 --> 00:03:26.649
+AI assistant: Please let us know your expected arrival time.
+
+00:03:29.518 --> 00:03:33.528
+Narrator: There is still no reply five minutes later, and the client
+
+00:03:33.528 --> 00:03:37.537
+Narrator: has not arrived. Under the contact preference in this example, the
+
+00:03:37.537 --> 00:03:41.546
+Narrator: assistant makes one call. It does not keep calling indefinitely or
+
+00:03:41.546 --> 00:03:44.098
+Narrator: promise an appointment extension without staff approval.
+
+00:03:46.967 --> 00:03:50.755
+AI assistant: Hi Jamie, this is Willow Spa's AI assistant checking on your
+
+00:03:50.755 --> 00:03:54.543
+AI assistant: appointment. Are you still able to come? I can pass your
+
+00:03:54.543 --> 00:03:56.954
+AI assistant: expected arrival time to the front desk.
+
+00:03:59.823 --> 00:04:04.361
+Customer: I am parking now. I will be inside in about three
+
+00:04:04.361 --> 00:04:06.424
+Customer: minutes. Sorry for the delay.
+
+00:04:09.293 --> 00:04:13.081
+AI assistant: Thank you. I have let reception know, and I will stop
+
+00:04:13.081 --> 00:04:16.869
+AI assistant: the reminders. The team will confirm how much treatment time is
+
+00:04:16.869 --> 00:04:18.247
+AI assistant: available when you arrive.
+
+00:04:21.116 --> 00:04:25.595
+Narrator: The useful work continues beyond the conversation: approved answers, a saved
+
+00:04:25.595 --> 00:04:30.075
+Narrator: booking, a reminder, a checked arrival status, and a clear staff
+
+00:04:30.075 --> 00:04:34.554
+Narrator: update. A trial can measure reception time, booking accuracy, and missed
+
+00:04:34.554 --> 00:04:39.034
+Narrator: appointments. It complements the booking tools the spa chooses to keep,
+
+00:04:39.034 --> 00:04:41.070
+Narrator: wherever supported connections are available.
+
+00:04:43.940 --> 00:04:47.811
+Narrator: Ask AI for Pure Public Use about a one-to-two-week trial of
+
+00:04:47.811 --> 00:04:51.681
+Narrator: a clearly defined reception role. The integration and contact rules are
+
+00:04:51.681 --> 00:04:55.552
+Narrator: agreed with the business first. Then decide whether the observed value
+
+00:04:55.552 --> 00:04:57.311
+Narrator: makes it a good fit.

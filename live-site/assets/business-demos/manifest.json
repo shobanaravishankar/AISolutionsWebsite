@@ -3,75 +3,135 @@
     "id": "restaurant",
     "industry": "Restaurant",
     "title": "The dinner rush, handled",
-    "duration_seconds": 300,
-    "source_file": "01_restaurant_AI_Staff_Demo.mp4",
-    "video": "assets/business-demos/restaurant.mp4",
+    "duration_seconds": 300.0,
+    "source_file": "restaurant-animated-v2.mp4",
+    "video": "assets/business-demos/restaurant-animated-v2.mp4",
     "poster": "assets/business-demos/restaurant.webp",
-    "captions": "assets/business-demos/restaurant.vtt",
-    "transcript": "assets/business-demos/restaurant-transcript.txt",
-    "bytes": 5963146,
-    "sha256": "23f72d89b96b7f350dde956cc5509bf8a4cb5fc1e33cd49cefc7e618ea7c0798",
-    "type": "illustrative concept video",
-    "release_status": "Review first cut only. Final publication held for voice revision; financial page-completeness wording also requires revision."
+    "captions": "assets/business-demos/restaurant-animated-v2.vtt",
+    "transcript": "assets/business-demos/restaurant-animated-v2-transcript.txt",
+    "bytes": 11765865,
+    "sha256": "686bf927600d2cc8098d80321683554f8aaeaebadef4ed4ab4838de99e572150",
+    "type": "illustrative animated workflow video",
+    "release_status": "Revised voices and animation prepared and locally checked. Production awaits current-source reconciliation and deployment access.",
+    "voice_cast": {
+      "AI assistant": "en-US-JennyNeural",
+      "Customer": "en-IN-NeerjaExpressiveNeural",
+      "Owner": "en-IN-NeerjaExpressiveNeural",
+      "Narrator": "en-US-AriaNeural",
+      "Adviser": "en-US-AriaNeural",
+      "Lawyer": "en-US-AriaNeural"
+    },
+    "original_first_cut": {
+      "file": "restaurant.mp4",
+      "sha256": "23f72d89b96b7f350dde956cc5509bf8a4cb5fc1e33cd49cefc7e618ea7c0798"
+    }
   },
   {
     "id": "spa",
     "industry": "Salon & spa",
     "title": "A calmer front desk",
-    "duration_seconds": 300,
-    "source_file": "02_spa_AI_Staff_Demo.mp4",
-    "video": "assets/business-demos/spa.mp4",
+    "duration_seconds": 300.0,
+    "source_file": "spa-animated-v2.mp4",
+    "video": "assets/business-demos/spa-animated-v2.mp4",
     "poster": "assets/business-demos/spa.webp",
-    "captions": "assets/business-demos/spa.vtt",
-    "transcript": "assets/business-demos/spa-transcript.txt",
-    "bytes": 5640970,
-    "sha256": "c453ca66813ed50957d8f9259ebee117ff335ec80518a94beb9f8a0fd7128062",
-    "type": "illustrative concept video",
-    "release_status": "Review first cut only. Final publication held for voice revision; financial page-completeness wording also requires revision."
+    "captions": "assets/business-demos/spa-animated-v2.vtt",
+    "transcript": "assets/business-demos/spa-animated-v2-transcript.txt",
+    "bytes": 11285938,
+    "sha256": "571f60ae3847310c252f9a1a978252dfaee0e1a61c6fdb83170d82a0528124fc",
+    "type": "illustrative animated workflow video",
+    "release_status": "Revised voices and animation prepared and locally checked. Production awaits current-source reconciliation and deployment access.",
+    "voice_cast": {
+      "AI assistant": "en-US-JennyNeural",
+      "Customer": "en-IN-NeerjaExpressiveNeural",
+      "Owner": "en-IN-NeerjaExpressiveNeural",
+      "Narrator": "en-US-AriaNeural",
+      "Adviser": "en-US-AriaNeural",
+      "Lawyer": "en-US-AriaNeural"
+    },
+    "original_first_cut": {
+      "file": "spa.mp4",
+      "sha256": "c453ca66813ed50957d8f9259ebee117ff335ec80518a94beb9f8a0fd7128062"
+    }
   },
   {
     "id": "legal",
     "industry": "Legal services",
     "title": "More preparation. Less chasing.",
-    "duration_seconds": 300,
-    "source_file": "03_legal_AI_Staff_Demo.mp4",
-    "video": "assets/business-demos/legal.mp4",
+    "duration_seconds": 300.0,
+    "source_file": "legal-animated-v2.mp4",
+    "video": "assets/business-demos/legal-animated-v2.mp4",
     "poster": "assets/business-demos/legal.webp",
-    "captions": "assets/business-demos/legal.vtt",
-    "transcript": "assets/business-demos/legal-transcript.txt",
-    "bytes": 5785650,
-    "sha256": "11274f4d090b441100628f0f188d50983ce0eb0bfbeb01fdf855d479f572de3c",
-    "type": "illustrative concept video",
-    "release_status": "Review first cut only. Final publication held for voice revision; financial page-completeness wording also requires revision."
+    "captions": "assets/business-demos/legal-animated-v2.vtt",
+    "transcript": "assets/business-demos/legal-animated-v2-transcript.txt",
+    "bytes": 10950453,
+    "sha256": "38de8e3421e648a7bdec5d1a41659c49c700c4185095066c6d58bfe61c7aaad3",
+    "type": "illustrative animated workflow video",
+    "release_status": "Revised voices and animation prepared and locally checked. Production awaits current-source reconciliation and deployment access.",
+    "voice_cast": {
+      "AI assistant": "en-US-JennyNeural",
+      "Customer": "en-IN-NeerjaExpressiveNeural",
+      "Owner": "en-IN-NeerjaExpressiveNeural",
+      "Narrator": "en-US-AriaNeural",
+      "Adviser": "en-US-AriaNeural",
+      "Lawyer": "en-US-AriaNeural"
+    },
+    "original_first_cut": {
+      "file": "legal.mp4",
+      "sha256": "11274f4d090b441100628f0f188d50983ce0eb0bfbeb01fdf855d479f572de3c"
+    }
   },
   {
     "id": "finance",
     "industry": "Financial services",
     "title": "A smoother start for every client",
-    "duration_seconds": 300,
-    "source_file": "04_finance_AI_Staff_Demo.mp4",
-    "video": "assets/business-demos/finance.mp4",
+    "duration_seconds": 300.0,
+    "source_file": "finance-animated-v2.mp4",
+    "video": "assets/business-demos/finance-animated-v2.mp4",
     "poster": "assets/business-demos/finance.webp",
-    "captions": "assets/business-demos/finance.vtt",
-    "transcript": "assets/business-demos/finance-transcript.txt",
-    "bytes": 5926087,
-    "sha256": "876897a9777d7ccabc0cbbf1da7c30b713bd3b3ef0b31629bf40a48a4105e013",
-    "type": "illustrative concept video",
-    "release_status": "Review first cut only. Final publication held for voice revision; financial page-completeness wording also requires revision."
+    "captions": "assets/business-demos/finance-animated-v2.vtt",
+    "transcript": "assets/business-demos/finance-animated-v2-transcript.txt",
+    "bytes": 10956944,
+    "sha256": "25a99b58f7eb5ddb0caad02578e0e4bddc37971aee387ed79a1023ed42d090ef",
+    "type": "illustrative animated workflow video",
+    "release_status": "Revised voices and animation prepared and locally checked. Production awaits current-source reconciliation and deployment access.",
+    "voice_cast": {
+      "AI assistant": "en-US-JennyNeural",
+      "Customer": "en-IN-NeerjaExpressiveNeural",
+      "Owner": "en-IN-NeerjaExpressiveNeural",
+      "Narrator": "en-US-AriaNeural",
+      "Adviser": "en-US-AriaNeural",
+      "Lawyer": "en-US-AriaNeural"
+    },
+    "original_first_cut": {
+      "file": "finance.mp4",
+      "sha256": "876897a9777d7ccabc0cbbf1da7c30b713bd3b3ef0b31629bf40a48a4105e013"
+    }
   },
   {
     "id": "marketing",
     "industry": "Marketing",
     "title": "From a business idea to a campaign",
-    "duration_seconds": 300,
-    "source_file": "05_marketing_AI_Staff_Demo.mp4",
-    "video": "assets/business-demos/marketing.mp4",
+    "duration_seconds": 300.0,
+    "source_file": "marketing-animated-v2.mp4",
+    "video": "assets/business-demos/marketing-animated-v2.mp4",
     "poster": "assets/business-demos/marketing.webp",
-    "captions": "assets/business-demos/marketing.vtt",
-    "transcript": "assets/business-demos/marketing-transcript.txt",
-    "bytes": 6166047,
-    "sha256": "0a22b41db7f7e298c92c015de0a4f0ea7355dacacfbd759ae15fed2b96d511a9",
-    "type": "illustrative concept video",
-    "release_status": "Review first cut only. Final publication held for voice revision; financial page-completeness wording also requires revision."
+    "captions": "assets/business-demos/marketing-animated-v2.vtt",
+    "transcript": "assets/business-demos/marketing-animated-v2-transcript.txt",
+    "bytes": 11424271,
+    "sha256": "f42b7a05c0a0434a9d76b269e783285371f149fb7e1699e0ba465d15390fe91b",
+    "type": "illustrative animated workflow video",
+    "release_status": "Revised voices and animation prepared and locally checked. Production awaits current-source reconciliation and deployment access.",
+    "voice_cast": {
+      "AI assistant": "en-US-JennyNeural",
+      "Customer": "en-IN-NeerjaExpressiveNeural",
+      "Owner": "en-IN-NeerjaExpressiveNeural",
+      "Narrator": "en-US-AriaNeural",
+      "Adviser": "en-US-AriaNeural",
+      "Lawyer": "en-US-AriaNeural"
+    },
+    "original_first_cut": {
+      "file": "marketing.mp4",
+      "sha256": "0a22b41db7f7e298c92c015de0a4f0ea7355dacacfbd759ae15fed2b96d511a9"
+    }
   }
 ]

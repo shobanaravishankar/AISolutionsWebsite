@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "html": {
+    "unique_ids": true,
+    "one_h1": true,
+    "five_demos": true,
+    "no_autoplay": true,
+    "all_preload_none": true,
+    "original_video_sources_preserved": 4
+  },
+  "media": [
+    {
+      "id": "restaurant",
+      "source_hash_matches": true,
+      "original_preserved": true,
+      "range_start_end": "passed",
+      "supporting_assets": "passed",
+      "caption_cues": 67
+    },
+    {
+      "id": "spa",
+      "source_hash_matches": true,
+      "original_preserved": true,
+      "range_start_end": "passed",
+      "supporting_assets": "passed",
+      "caption_cues": 67
+    },
+    {
+      "id": "legal",
+      "source_hash_matches": true,
+      "original_preserved": true,
+      "range_start_end": "passed",
+      "supporting_assets": "passed",
+      "caption_cues": 64
+    },
+    {
+      "id": "finance",
+      "source_hash_matches": true,
+      "original_preserved": true,
+      "range_start_end": "passed",
+      "supporting_assets": "passed",
+      "caption_cues": 67
+    },
+    {
+      "id": "marketing",
+      "source_hash_matches": true,
+      "original_preserved": true,
+      "range_start_end": "passed",
+      "supporting_assets": "passed",
+      "caption_cues": 68
+    }
+  ]
+}

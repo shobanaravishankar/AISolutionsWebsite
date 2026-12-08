@@ -1,0 +1,83 @@
+The dinner rush, handled
+Illustrative animated workflow. Fictional business and data; simulated system actions.
+Voices: Jenny — AI assistant; Neerja Expressive — customer/owner; Aria — narrator/professional reviewer.
+
+00:00:00.000 | Narrator | A busy Friday evening
+The dining room is full. The kitchen is moving quickly, and the phone rings while the owner is serving a table. Here is an illustrative restaurant workflow: an AI assistant helps callers, confirms details, and follows an order through pickup. Harbor Kitchen and every customer in this story are fictional.
+On screen: ILLUSTRATIVE DEMO / Fictional restaurant and customers / Synthetic voices and simulated actions
+
+00:00:21.148 | Customer | A familiar first question
+Hi, are you still taking takeout orders? I would like something vegetarian, but I only have about thirty minutes before I need to leave.
+On screen: Incoming call / Takeout question / Estimated pickup needed
+
+00:00:32.136 | AI assistant | Use the restaurant's information
+Yes, our kitchen is accepting orders. Today's menu includes tomato basil pasta and a vegetable rice bowl. The kitchen's current pickup estimate is thirty minutes. Which would you prefer?
+On screen: Demo kitchen: accepting orders / Approved menu loaded / Current estimate: 30 minutes
+
+00:00:47.199 | Customer | Ingredients and preferences
+Does the tomato basil pasta have eggs? And how much is it? I would like two portions, with no onions in one of them.
+On screen: Ingredient question / Two portions / One modification
+
+00:00:58.459 | AI assistant | Ask before confirming
+The approved recipe lists no egg, and each portion is fourteen dollars before tax. Are there any food allergies we should tell the kitchen about, or is avoiding egg a preference?
+On screen: Recipe: no egg listed / Price: $14 per portion / Allergy check before confirmation
+
+00:01:11.343 | Customer | Record the right detail
+No allergies, it is just a preference. Please make one without onions. Pickup is fine. My name is Alex.
+On screen: Customer: Alex / No reported allergy / One portion without onions
+
+00:01:23.553 | AI assistant | Read the order back
+That is two tomato basil pastas, one without onions, for Alex. Twenty-eight dollars before tax. Pickup is estimated for six thirty. Is that correct, and may we text you about this order and call if it remains uncollected?
+On screen: Order read-back / Pickup: 6:30 PM / Request permission for order updates
+
+00:01:41.242 | Customer | Customer confirmation
+Yes, that is correct. You can text me about the order, and call if you need to check when I am coming.
+On screen: Order confirmed by customer / Order-related updates accepted / No marketing subscription
+
+00:01:50.815 | Narrator | An action needs a receipt
+In this scenario, the assistant submits the order to a connected kitchen system. It reports success only after the kitchen accepts it. A payment link, if used, comes from the restaurant's checkout system. The assistant does not ask a caller to read card details aloud.
+On screen: SIMULATED KITCHEN RECEIPT / Order accepted / Preparation started
+
+00:02:10.522 | Customer | A last-minute change
+Sorry, can you make both portions without onions instead? I have just checked with the other person.
+On screen: Change request / Kitchen status required / No automatic assumption
+
+00:02:19.851 | AI assistant | Check before promising
+Let me check whether the kitchen can still change it. The kitchen has accepted that update: both portions without onions. Your pickup estimate is unchanged.
+On screen: SIMULATED CHANGE CONFIRMATION / Both portions: no onions / Pickup estimate unchanged
+
+00:02:32.118 | Narrator | Thirty minutes later
+Now the demonstration jumps forward thirty minutes. The kitchen has marked the order ready, but it has not been collected. The reminder is triggered by that actual order status and the agreed pickup time, rather than a timer alone.
+On screen: TIME JUMP: 6:30 PM / Kitchen marked READY / Not collected
+
+00:02:48.411 | AI assistant | A helpful pickup text
+Hi Alex, your Harbor Kitchen order is ready for pickup. Are you on your way? Please reply with your expected arrival time, or call the restaurant if your plans have changed.
+On screen: SIMULATED ORDER TEXT / Ready for collection / Awaiting a reply
+
+00:03:01.743 | Narrator | Five minutes without a reply
+Five more minutes pass. There is no reply and the order remains uncollected. Because Alex agreed to order-related contact, the demonstration places one follow-up call. A reply, collection, cancellation, or staff intervention would stop the escalation.
+On screen: TIME JUMP: 6:35 PM / Still uncollected / One follow-up call
+
+00:03:21.195 | AI assistant | A courteous check-in
+Hi Alex, this is Harbor Kitchen's AI assistant checking on your pickup order. It is ready. Are you still coming, or would you like me to let the team know about a change?
+On screen: SIMULATED FOLLOW-UP CALL / Ask for arrival estimate / Offer staff assistance
+
+00:03:34.029 | Customer | Keep the team informed
+I am sorry, traffic is slow. I should be there in about ten minutes. Where should I collect it when I arrive?
+On screen: Customer reply received / ETA: about 10 minutes / Pickup instructions requested
+
+00:03:44.377 | AI assistant | Close the loop
+Thank you. Collect it at the pickup counter by the entrance. I have added your arrival estimate to the order and notified the team. There will not be another automatic reminder for this order.
+On screen: SIMULATED STAFF UPDATE / Arrival estimate recorded / Further reminders stopped
+
+00:03:58.782 | Narrator | When an allergy is involved
+A different caller reports an egg allergy. A recipe showing no egg does not establish that preparation avoids cross-contact. In that branch, the assistant alerts the kitchen and waits for an authorized answer before confirming suitability. It never invents an allergen-free guarantee.
+On screen: ALTERNATE CUSTOMER / Allergy flagged for kitchen / Suitability remains unconfirmed
+
+00:04:19.169 | Narrator | More everyday questions
+The same role can be configured for opening hours, the address, delivery coverage, sold-out items, and order status. Delivery requires a connected dispatch service. Changes, refunds, unusual requests, and unanswered follow-ups go to staff under the restaurant's chosen rules.
+On screen: Menu and location questions / Delivery only with a connected service / Exceptions go to staff
+
+00:04:39.671 | Narrator | A focused trial
+The value to measure is practical: accurate orders, fewer interrupted staff tasks, and fewer forgotten pickups. Start with one restaurant's approved menu and order system. Ask AI for Pure Public Use about a scoped one-to-two-week trial, then review the results before choosing a subscription.
+On screen: Choose one role / Agree the trial scope / Measure the outcome

@@ -1,0 +1,166 @@
+{
+  "duration": 89.924,
+  "voices": {
+    "Narrator": "en-US-AriaNeural",
+    "Caller": "en-IN-NeerjaExpressiveNeural",
+    "Jenny": "en-US-JennyNeural"
+  },
+  "scenes": [
+    {
+      "kind": "call",
+      "title": "The dinner rush is on.",
+      "time": "6:00 PM",
+      "start": 0,
+      "duration": 8.392,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "The dinner rush is on. Here's an illustrative order journey, with an assistant handling the call.",
+          "start": 0.4,
+          "end": 7.312
+        }
+      ]
+    },
+    {
+      "kind": "order",
+      "title": "A conversation becomes an order.",
+      "time": "6:00 PM",
+      "start": 8.392,
+      "duration": 18.056,
+      "lines": [
+        {
+          "speaker": "Caller",
+          "text": "Hi! Could I order two tomato basil pastas, with no onions in one?",
+          "start": 0.4,
+          "end": 6.856
+        },
+        {
+          "speaker": "Jenny",
+          "text": "Of course. That's two pastas, one without onions. Twenty-eight dollars before tax. Is that correct?",
+          "start": 7.136,
+          "end": 16.976
+        }
+      ]
+    },
+    {
+      "kind": "send",
+      "title": "Confirm first. Then send.",
+      "time": "6:01 PM",
+      "start": 26.448,
+      "duration": 11.528,
+      "lines": [
+        {
+          "speaker": "Caller",
+          "text": "Yes. You can text me about pickup, and call if I'm late.",
+          "start": 0.4,
+          "end": 6.136
+        },
+        {
+          "speaker": "Jenny",
+          "text": "Thanks. I'll send that to the kitchen now.",
+          "start": 6.416,
+          "end": 10.448
+        }
+      ]
+    },
+    {
+      "kind": "change",
+      "title": "A change needs a real answer.",
+      "time": "6:02 PM",
+      "start": 37.976,
+      "duration": 12.652,
+      "lines": [
+        {
+          "speaker": "Caller",
+          "text": "Could you make both without onions?",
+          "start": 0.4,
+          "end": 3.256
+        },
+        {
+          "speaker": "Jenny",
+          "text": "I'll check with the kitchen.",
+          "start": 3.536,
+          "end": 5.696
+        },
+        {
+          "speaker": "Jenny",
+          "text": "They've accepted the change. Both portions, without onions.",
+          "start": 6.196,
+          "end": 11.572
+        }
+      ]
+    },
+    {
+      "kind": "ready",
+      "title": "Ready is a kitchen event.",
+      "time": "6:30 PM \u00b7 TIME JUMP",
+      "start": 50.628,
+      "duration": 7.6,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Thirty minutes later, the kitchen marks the order ready. It hasn't been collected.",
+          "start": 0.4,
+          "end": 6.52
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": "One useful pickup update.",
+      "time": "6:30 PM",
+      "start": 58.228,
+      "duration": 7.84,
+      "lines": [
+        {
+          "speaker": "Jenny",
+          "text": "Hi Alex, your order is ready for pickup. Reply if your plans have changed.",
+          "start": 0.4,
+          "end": 6.76
+        }
+      ]
+    },
+    {
+      "kind": "followup",
+      "title": "Check the status before calling.",
+      "time": "6:35 PM \u00b7 TIME JUMP",
+      "start": 66.068,
+      "duration": 12.296,
+      "lines": [
+        {
+          "speaker": "Narrator",
+          "text": "Five minutes later: still uncollected, no reply, and the agreed follow-up is allowed.",
+          "start": 0.4,
+          "end": 6.592
+        },
+        {
+          "speaker": "Jenny",
+          "text": "Hi Alex. Just checking when you'll arrive.",
+          "start": 6.872,
+          "end": 11.216
+        }
+      ]
+    },
+    {
+      "kind": "handoff",
+      "title": "The team stays in control.",
+      "time": "6:35 PM",
+      "start": 78.364,
+      "duration": 11.56,
+      "lines": [
+        {
+          "speaker": "Caller",
+          "text": "I'm about ten minutes away.",
+          "start": 0.4,
+          "end": 2.944
+        },
+        {
+          "speaker": "Jenny",
+          "text": "Thanks. I've let the team know. We'll stop the reminders.",
+          "start": 3.224,
+          "end": 9.08
+        }
+      ]
+    }
+  ]
+}

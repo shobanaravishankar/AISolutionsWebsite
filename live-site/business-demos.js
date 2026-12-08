@@ -22,12 +22,12 @@
       event.preventDefault();
       opener = link;
       const id = link.dataset.demo;
-      const path = `assets/business-demos/${id}`;
+      const path = `assets/business-demos/${link.dataset.mediaBase || id}`;
       title.textContent = link.querySelector('h2').textContent;
       document.getElementById('demo-player-industry').textContent = `${link.querySelector('.demo-industry').textContent} · 5-minute illustrative demo`;
       document.getElementById('demo-transcript').href = `${path}-transcript.txt`;
       document.getElementById('demo-download').href = link.getAttribute('href');
-      video.poster = `${path}.webp`;
+      video.poster = `assets/business-demos/${id}.webp`;
       video.src = link.getAttribute('href');
       video.setAttribute('aria-label',title.textContent);
       const track = document.createElement('track');

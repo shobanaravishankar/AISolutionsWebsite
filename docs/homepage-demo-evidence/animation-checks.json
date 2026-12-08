@@ -1,0 +1,37 @@
+[
+  {
+    "id": "restaurant",
+    "workflow_change": "order modification",
+    "changed_pixels_above_15": 3365,
+    "voice_cast_metadata": "passed",
+    "decoded_frame_comparison": "passed"
+  },
+  {
+    "id": "spa",
+    "workflow_change": "saved booking receipt",
+    "changed_pixels_above_15": 2874,
+    "voice_cast_metadata": "passed",
+    "decoded_frame_comparison": "passed"
+  },
+  {
+    "id": "legal",
+    "workflow_change": "draft generation",
+    "changed_pixels_above_15": 6891,
+    "voice_cast_metadata": "passed",
+    "decoded_frame_comparison": "passed"
+  },
+  {
+    "id": "finance",
+    "workflow_change": "missing versus supplied page",
+    "changed_pixels_above_15": 47563,
+    "voice_cast_metadata": "passed",
+    "decoded_frame_comparison": "passed"
+  },
+  {
+    "id": "marketing",
+    "workflow_change": "approval and publishing stages",
+    "changed_pixels_above_15": 26928,
+    "voice_cast_metadata": "passed",
+    "decoded_frame_comparison": "passed"
+  }
+]

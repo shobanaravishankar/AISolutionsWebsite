@@ -1,6 +1,8 @@
 # Five industry demos: implementation and claims audit
 
-Reviewed December 7, 2026. **Release status: HOLD for recorded-voice revision and production-origin access.** This review covers every narration/dialogue line and on-screen state in the five 300-second first cuts. Times below refer to those original cuts and will change if narration is rebuilt. The media manifest identifies their exact hashes.
+Reviewed December 7, 2026. **Production remains on hold for current-source reconciliation and deployment access.** This review covers every narration/dialogue line and on-screen state in the five 300-second first cuts, with the revision-2 corrections recorded below. Table times refer to the original cuts; the revised scene timeline is included with the release evidence. The media manifest identifies the exact files and hashes.
+
+Revision 2 uses the user's selected casting: Jenny for the AI assistant, Neerja Expressive for customers/callers/owners, and Aria for narration and professional reviewer roles. All five films were rebuilt as animated workflow illustrations, with the financial wording corrections incorporated. The animation is authored scenario data, not evidence of a working integration. The source handoff from **Krish's Codex** is still pending; the recovered public-homepage checkpoint does not establish complete source synchronization.
 
 ## Finding
 
@@ -12,7 +14,7 @@ Classification used below:
 - **Build/integration required:** a practical implementation path exists, but the required end-to-end business connection is not evidenced in this project.
 - **Unsupported as a general promise:** a claim would be misleading without the stated narrower condition. These are concrete content restrictions, not fixed by an “illustrative” label alone.
 
-The user rejected the sound of the restaurant recording. All five share the same Windows System.Speech pipeline: Microsoft Mark narrator, Microsoft Zira Desktop assistant, Microsoft David Desktop other speakers, rate -1. Keep these first cuts for review only. New neural-voice auditions are separate; no current first cut is approved as final audio.
+The rejected first cuts used Windows System.Speech: Microsoft Mark narrator, Microsoft Zira Desktop assistant, Microsoft David Desktop other speakers, rate -1. They remain preserved under their original filenames. The revised media use the selected neural voices and separate versioned filenames; the originals are not final-release assets.
 
 ## Restaurant — Harbor Kitchen
 
@@ -63,13 +65,13 @@ The user rejected the sound of the restaurant recording. All five share the same
 | 0:22–1:12 | Verified secure portal and service-specific checklist | Build/integration required. An authenticated, authorized client workspace, purpose-limited data collection, audit trail and firm-approved checklist. No financial onboarding integration was found in the inspected evidence. |
 | 1:12–1:59 | Guide upload and signature while client controls signing | Feasible with a document repository and e-sign provider. Agent guides; client signs. Expose real document states without collecting sensitive material in an ordinary public chat. |
 | 1:59–2:19 | File readability, listed pages and requested statement period | Feasible structural checks plus OCR and review. PDF page count only counts uploaded pages; it cannot prove the original document is complete. |
-| 2:19–2:35 | “Page two missing” on screen | **Specific correction required for rebuild.** Speech says the file “appears” to contain pages one and three, but the on-screen state is more certain. Change to “Printed labels: pages 1 and 3 / Possible missing page 2 / Client confirmation requested.” Say “The printed page labels appear to show pages one and three. Please check whether page two is missing.” Requires readable original page labels or an independently known expected page inventory. Otherwise report “completeness could not be verified.” |
-| 2:48–3:05 | “Statement complete”; required pages now present | **Narrow wording for rebuild:** “Expected page labels present / Agreement awaiting signature / Adviser review remains.” Say “The expected page labels are now present; the adviser still needs to review the document.” Never claim semantic completeness from OCR/page count alone. [OCR page/confidence output](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept-read?view=doc-intel-4.0.0). |
+| 2:19–2:35 | Original: “Page two missing” on screen | **Corrected in revision 2 (2:18–2:34).** On screen: “Printed labels: pages 1 and 3 / Possible missing page 2 / Client confirmation requested.” Speech now asks the client to check the apparent missing printed page. Requires readable original page labels or an independently known expected page inventory. Otherwise report that completeness could not be verified. |
+| 2:48–3:05 | Original: “Statement complete”; required pages now present | **Corrected in revision 2 (2:47–3:06).** On screen: “Expected page labels present / Agreement awaiting signature / Adviser review remains.” Speech explicitly says the adviser must still review the document. Never claim semantic completeness from OCR/page count alone. [OCR page/confidence output](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept-read?view=doc-intel-4.0.0). |
 | 3:05–3:31 | Refer investment choice to adviser | Feasible routing; the script correctly does not select an investment or approve eligibility. Preserve this boundary in implementation. |
 | 3:31–4:28 | Reminder suppressed after signature; package ready for review | Build/integration required. Verify e-sign completion with provider state/events, reconcile duplicate/out-of-order events, recheck before contact and retain withdrawal/opt-out states. Docusign distinguishes sent, viewed and completed; a viewed envelope is not a signed agreement. [Docusign status codes](https://developers.docusign.com/docs/esign-rest-api/esign101/concepts/envelopes/status-codes), [webhooks](https://developers.docusign.com/platform/webhooks). |
 | 4:28–5:00 | Adviser handoff and trial measurement | Feasible with confirmed staff notification and linked source documents. “Ready for review” does not imply account, compliance or investment approval. |
 
-**Unsupported expansion to avoid:** arbitrary-document completeness guarantees, account approval, or fully secure onboarding inferred from a mock screen. The two exact page-completeness lines above are queued for correction before final publication.
+**Unsupported expansion to avoid:** arbitrary-document completeness guarantees, account approval, or fully secure onboarding inferred from a mock screen. The financial handoff graphic now ends at “Ready for adviser”; it does not depict account approval.
 
 ## Marketing
 
@@ -89,4 +91,4 @@ Local evidence inspected: the campaign scripts/timeline/rendering pipeline; `ari
 
 Before representing any workflow as working for a client, test it with that client's selected systems: authorized access, actual success/failure receipts, retries without duplicates, concurrent changes, expired connections, staff takeover, consent withdrawal and stop conditions. These are implementation acceptance requirements; this content audit did not execute real customer actions.
 
-Before publishing these videos as final: replace the rejected narration, revise the two financial page-completeness scenes, regenerate matching captions/transcripts, check the revised media, and deploy only the bounded homepage update to the confirmed current origin. Current GitHub `dist/` is an older website and must not replace production.
+Before production replacement: reconcile Krish's Codex's current source and deployment mapping, apply the bounded homepage update there, and validate it on the real origin. Current GitHub `dist/` is an older website and must not replace production. The media revision does not remove any business-integration requirement in this audit.

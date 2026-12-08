@@ -1,0 +1,75 @@
+A smoother start for every client
+Illustrative animated workflow. Fictional business and data; simulated system actions.
+Voices: Jenny — AI assistant; Neerja Expressive — customer/owner; Aria — narrator/professional reviewer.
+
+00:00:00.000 | Narrator | The paperwork before the relationship
+A client is ready to work with a financial-services firm, but onboarding stalls across forms, emails, and missing attachments. This illustrative workflow shows an assistant guiding the process into a complete review package. Northline Advisory, its clients, and all records shown here are fictional.
+On screen: ILLUSTRATIVE DEMO / Fictional advisory firm and client / Synthetic voices and simulated actions
+
+00:00:21.757 | Customer | A client needs a starting point
+Hi, I started your onboarding form but was not sure what to upload. Can somebody walk me through it? I do not want to send the wrong documents.
+On screen: Onboarding in progress / Client needs guidance / No sensitive details in ordinary chat
+
+00:00:35.425 | AI assistant | Start in the secure workspace
+Yes. Open the firm's secure onboarding page and complete its verification step. I can explain the approved checklist there and help you see what is still missing. Please do not read passwords or account numbers aloud.
+On screen: Secure onboarding portal / Verification before record access / Checklist-based guidance
+
+00:00:52.672 | Narrator | A checklist for this service
+After verification, the demonstration loads the checklist for the selected service. Different services may need different documents. The assistant does not invent requirements or ask every client for the same sensitive information without a defined purpose.
+On screen: SIMULATED VERIFIED SESSION / Service-specific checklist / Purpose-limited collection
+
+00:01:11.559 | AI assistant | One manageable step at a time
+Your profile form is complete. The checklist still asks for the signed service agreement and the statement you selected for adviser review. You can upload them through this page. Which would you like to do first?
+On screen: Profile complete / Agreement missing / Selected statement missing
+
+00:01:27.893 | Customer | Explain the task simply
+I have the statement as a PDF. Do you need the whole document, or just the page with the balance? And where do I sign the agreement?
+On screen: Client has PDF / Completeness question / Signing guidance requested
+
+00:01:41.016 | AI assistant | Use the firm's instructions
+This checklist asks for every page of the statement so the adviser can review the full document. The agreement has a marked signature field in the secure signing page. I can show you the step, but the decision to sign is yours.
+On screen: Approved upload instructions / All required pages / Client controls signature
+
+00:01:57.905 | Narrator | Check completeness, not eligibility
+The fictional client uploads a statement. The assistant checks whether the file opens, whether the listed pages are present, and whether the requested period is included. Those checks prepare the package for review; they do not approve an account or decide which products suit the client.
+On screen: SIMULATED FILE CHECK / Readable file and page count / No account approval
+
+00:02:18.196 | AI assistant | Catch a missing page early
+The printed page labels appear to show pages one and three. Please check whether page two is missing, and upload the complete statement if you have it. Your progress is saved, so you do not need to start again.
+On screen: Printed labels: pages 1 and 3 / Possible missing page 2 / Client confirmation requested
+
+00:02:34.196 | Customer | Avoid another round of chasing
+That makes sense. I uploaded the wrong copy. Here is the complete file. Can you tell me whether anything else is missing now?
+On screen: Replacement file uploaded / Completeness recheck / Client asks for status
+
+00:02:47.392 | AI assistant | Show a clear status
+The expected page labels are now present; the adviser still needs to review the document. The signed agreement is still outstanding. Once that is completed, the package can go to the adviser. I will not mark your account as approved.
+On screen: Expected page labels present / Agreement awaiting signature / Adviser review remains
+
+00:03:05.580 | Customer | A financial question appears
+While I am here, which investment should I choose? I would like something that earns more without taking much risk.
+On screen: Client asks for a recommendation / Adviser discussion needed / Question recorded
+
+00:03:16.417 | AI assistant | Prepare the adviser conversation
+Your adviser can discuss suitable options with you. I can add that question to the meeting notes and help collect the information your adviser asks for. I cannot determine a suitable investment from this conversation.
+On screen: Question added to review notes / No investment selected / Adviser retains the decision
+
+00:03:32.524 | Narrator | A reminder with a stopping condition
+In the next scene, time has passed and the client has agreed to an onboarding reminder. The assistant checks that the agreement is still unsigned before contacting them. If it is signed or the client has withdrawn, the reminder is cancelled.
+On screen: TIME JUMP / Preference and status checked / No reminder after completion
+
+00:03:49.962 | AI assistant | A concise reminder
+Your onboarding progress is saved. The service agreement is the only item still awaiting completion. Please use the secure portal, or contact the team if you would like help before deciding whether to sign.
+On screen: SIMULATED REMINDER / One remaining item / Human assistance available
+
+00:04:05.700 | Narrator | A clean handover
+After the agreement is signed, the demonstration prepares a review package: the checklist, source documents, unresolved questions, and an activity record. The adviser receives a notification. The assistant reports ready for review, rather than implying that approval, compliance review, or account opening is finished.
+On screen: SIMULATED REVIEW PACKAGE / Documents and questions organized / Ready for adviser review
+
+00:04:28.682 | Adviser | A clearer starting point
+I can see the complete documents and the client's questions in one place. I will review them and confirm the next steps with the client.
+On screen: Adviser receives package / Professional review starts / Next steps remain with staff
+
+00:04:40.140 | Narrator | Measure a better process
+The trial measures completion time, missing-document follow-ups, client effort, and staff correction work. Ask AI for Pure Public Use about a one-to-two-week trial of a defined onboarding role, connected to the firm's approved process, with clear access and review boundaries.
+On screen: Completion time and missing items / Defined onboarding workflow / Try, measure, decide

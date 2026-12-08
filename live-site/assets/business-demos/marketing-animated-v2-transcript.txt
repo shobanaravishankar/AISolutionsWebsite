@@ -1,0 +1,75 @@
+From a business idea to a campaign
+Illustrative animated workflow. Fictional business and data; simulated system actions.
+Voices: Jenny — AI assistant; Neerja Expressive — customer/owner; Aria — narrator/professional reviewer.
+
+00:00:00.000 | Narrator | The owner has something to say
+A restaurant has a weekday special. A spa has appointment openings. A professional firm has useful information to share. The owner wants consistent marketing but has little time to plan, write, publish, and follow up. This illustrative workflow turns one approved brief into a measurable campaign.
+On screen: ILLUSTRATIVE DEMO / Fictional businesses and campaign / Synthetic voices and simulated actions
+
+00:00:22.196 | Owner | A concrete campaign brief
+We have several facial appointments available next Tuesday. Help me prepare a friendly social post and an email for existing customers who agreed to receive marketing. I want people to ask about those openings.
+On screen: Fictional spa campaign / Next Tuesday availability / Consented marketing audience
+
+00:00:39.139 | AI assistant | Get the important facts first
+Which facial should we feature, is there an approved offer, and where should inquiries go? I will use those details and send you drafts before anything is published.
+On screen: Service and offer required / Inquiry destination required / Draft before publication
+
+00:00:50.701 | Owner | Keep the offer accurate
+Feature the Express Facial. There is no discount. Use our approved photo and booking link, and keep the tone warm. Please do not imply there are only two spaces unless the calendar actually says that.
+On screen: Express Facial / No discount / Approved photo and booking link
+
+00:01:07.726 | Narrator | Create from a reliable brief
+The assistant uses the approved service description, brand style, image, and link. It produces a social caption, a short email, and a suggested publication schedule. It does not invent reviews, discounts, results, or scarcity to make the post sound more persuasive.
+On screen: SIMULATED DRAFT WORKSPACE / Approved facts and assets / Three campaign components
+
+00:01:27.256 | AI assistant | A customer-friendly first draft
+A little time for yourself next Tuesday? Our Express Facial is a thirty-minute refresh with cleansing, gentle exfoliation, and a moisturizing finish. Explore the available times through our booking link, or message the spa with a question.
+On screen: DRAFT CAPTION / Express Facial: 30 minutes / Owner review required
+
+00:01:44.367 | Owner | Make a useful revision
+That sounds good. Shorten the first sentence and make the invitation more direct. Keep the service description, and show me how it looks on a phone.
+On screen: Revision requested / Mobile preview / Service facts preserved
+
+00:01:57.431 | AI assistant | Revise without publishing
+The revised opening is: Make time for a refresh next Tuesday. The mobile preview and email version are ready. Please confirm the final wording, image, audience, and publication time before I schedule them.
+On screen: SIMULATED MOBILE PREVIEW / Revised caption / Awaiting owner approval
+
+00:02:12.846 | Narrator | Approval, then a checked action
+The owner approves the specific material and schedule. In this scenario, connected publishing tools return confirmation for the social post and scheduled email. If a platform rejects an image or a connection expires, the owner sees the issue; the assistant does not report a successful publication.
+On screen: SIMULATED APPROVAL / Publishing receipt required / Failures go to owner
+
+00:02:33.513 | Owner | Approve the actual campaign
+I approve this caption, this photo, and the email to our opted-in list. Schedule them for the times shown, and flag any question that needs a staff answer.
+On screen: Approved content and assets / Approved audience and schedule / Staff escalation requested
+
+00:02:46.565 | Narrator | Follow inquiries through
+When someone responds, the assistant can answer approved service questions and guide them to the business's inquiry or booking route. It records the campaign source when available. A sensitive complaint, an uncertain claim, or a request outside the agreed role goes to staff.
+On screen: SIMULATED INQUIRY / Approved answers only / Attribution when available
+
+00:03:05.444 | Customer | A lead has a real question
+I saw your post about the facial. I have only half an hour. Is it thirty minutes, and where can I see the available appointments?
+On screen: Campaign inquiry / Duration question / Availability link requested
+
+00:03:17.112 | AI assistant | A clear next step
+Yes, the Express Facial is listed as thirty minutes. Use the spa's booking link to see available appointments. If the time you need is not there, I can show you how to contact the team.
+On screen: Approved duration / Connected booking route / No invented appointment availability
+
+00:03:31.022 | Narrator | Adapt the approach by industry
+For a restaurant, the campaign could feature an approved takeout special. For a legal firm, it could share a staff-reviewed checklist. For a financial-services firm, it could invite people to an approved educational event. Each business supplies its facts, audience, and review requirements.
+On screen: Restaurant: approved special / Legal: reviewed checklist / Finance: approved event
+
+00:03:51.916 | Owner | Ask for outcomes, not a pile of posts
+Show me what happened after the campaign. I would like to know how many useful inquiries came through and which became customers, where that can be traced.
+On screen: Owner requests a report / Qualified inquiries / Attributable customer outcomes
+
+00:04:04.011 | AI assistant | Report what is known
+The demonstration report separates published posts, visits, inquiries, and confirmed outcomes. Unattributed activity is shown separately. Views alone are not counted as sales, and the report identifies which figures need staff confirmation.
+On screen: SIMULATED REPORT / Views, inquiries, and outcomes separated / Unknown attribution remains unknown
+
+00:04:21.844 | Narrator | A sensible value conversation
+The goal is to create useful demand and reduce repetitive marketing work. Any financial example is an illustration, not a promised result. A trial should track the work saved, the qualified inquiries, and the additional contribution from confirmed sales without counting the same benefit twice.
+On screen: Illustrative value discussion / Measure staff time separately / Track attributable contribution
+
+00:04:42.266 | Narrator | Start with one campaign
+Ask AI for Pure Public Use about a scoped one-to-two-week trial. Agree the channels, publishing permissions, review steps, and success measures. Then review the actual campaign results before choosing a subscription or expanding to more channels.
+On screen: One campaign and defined channels / Owner-approved publishing / Try, measure, decide

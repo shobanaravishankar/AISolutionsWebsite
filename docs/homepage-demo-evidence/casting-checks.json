@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "utterances": 96,
+  "voice_counts": {
+    "en-US-AriaNeural": 35,
+    "en-IN-NeerjaExpressiveNeural": 26,
+    "en-US-JennyNeural": 35
+  },
+  "checked": "Exact script/voice request metadata and nonempty 24kHz mono wave files"
+}

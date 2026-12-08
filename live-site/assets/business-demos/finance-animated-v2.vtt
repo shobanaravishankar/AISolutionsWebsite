@@ -1,0 +1,204 @@
+WEBVTT
+
+NOTE Illustrative scenario; synthetic voices. Caption chunk timing is approximate.
+
+00:00:00.180 --> 00:00:04.738
+Narrator: A client is ready to work with a financial-services firm, but
+
+00:00:04.738 --> 00:00:09.296
+Narrator: onboarding stalls across forms, emails, and missing attachments. This illustrative workflow
+
+00:00:09.296 --> 00:00:13.854
+Narrator: shows an assistant guiding the process into a complete review package.
+
+00:00:13.854 --> 00:00:18.412
+Narrator: Northline Advisory, its clients, and all records shown here are fictional.
+
+00:00:21.937 --> 00:00:25.921
+Customer: Hi, I started your onboarding form but was not sure what
+
+00:00:25.921 --> 00:00:29.906
+Customer: to upload. Can somebody walk me through it? I do not
+
+00:00:29.906 --> 00:00:32.079
+Customer: want to send the wrong documents.
+
+00:00:35.605 --> 00:00:39.798
+AI assistant: Yes. Open the firm's secure onboarding page and complete its verification
+
+00:00:39.798 --> 00:00:43.991
+AI assistant: step. I can explain the approved checklist there and help you
+
+00:00:43.991 --> 00:00:48.183
+AI assistant: see what is still missing. Please do not read passwords or
+
+00:00:48.183 --> 00:00:49.327
+AI assistant: account numbers aloud.
+
+00:00:52.852 --> 00:00:57.546
+Narrator: After verification, the demonstration loads the checklist for the selected service.
+
+00:00:57.546 --> 00:01:02.240
+Narrator: Different services may need different documents. The assistant does not invent
+
+00:01:02.240 --> 00:01:06.934
+Narrator: requirements or ask every client for the same sensitive information without
+
+00:01:06.934 --> 00:01:08.214
+Narrator: a defined purpose.
+
+00:01:11.739 --> 00:01:15.653
+AI assistant: Your profile form is complete. The checklist still asks for the
+
+00:01:15.653 --> 00:01:19.567
+AI assistant: signed service agreement and the statement you selected for adviser review.
+
+00:01:19.567 --> 00:01:23.481
+AI assistant: You can upload them through this page. Which would you like
+
+00:01:23.481 --> 00:01:24.548
+AI assistant: to do first?
+
+00:01:28.073 --> 00:01:31.983
+Customer: I have the statement as a PDF. Do you need the
+
+00:01:31.983 --> 00:01:35.893
+Customer: whole document, or just the page with the balance? And where
+
+00:01:35.893 --> 00:01:37.670
+Customer: do I sign the agreement?
+
+00:01:41.196 --> 00:01:44.696
+AI assistant: This checklist asks for every page of the statement so the
+
+00:01:44.696 --> 00:01:48.196
+AI assistant: adviser can review the full document. The agreement has a marked
+
+00:01:48.196 --> 00:01:51.696
+AI assistant: signature field in the secure signing page. I can show you
+
+00:01:51.696 --> 00:01:54.560
+AI assistant: the step, but the decision to sign is yours.
+
+00:01:58.085 --> 00:02:02.094
+Narrator: The fictional client uploads a statement. The assistant checks whether the
+
+00:02:02.094 --> 00:02:06.103
+Narrator: file opens, whether the listed pages are present, and whether the
+
+00:02:06.103 --> 00:02:10.112
+Narrator: requested period is included. Those checks prepare the package for review;
+
+00:02:10.112 --> 00:02:14.121
+Narrator: they do not approve an account or decide which products suit
+
+00:02:14.121 --> 00:02:14.850
+Narrator: the client.
+
+00:02:18.376 --> 00:02:21.895
+AI assistant: The printed page labels appear to show pages one and three.
+
+00:02:21.895 --> 00:02:25.413
+AI assistant: Please check whether page two is missing, and upload the complete
+
+00:02:25.413 --> 00:02:28.932
+AI assistant: statement if you have it. Your progress is saved, so you
+
+00:02:28.932 --> 00:02:30.851
+AI assistant: do not need to start again.
+
+00:02:34.376 --> 00:02:39.001
+Customer: That makes sense. I uploaded the wrong copy. Here is the
+
+00:02:39.001 --> 00:02:43.627
+Customer: complete file. Can you tell me whether anything else is missing
+
+00:02:43.627 --> 00:02:44.047
+Customer: now?
+
+00:02:47.572 --> 00:02:51.604
+AI assistant: The expected page labels are now present; the adviser still needs
+
+00:02:51.604 --> 00:02:55.637
+AI assistant: to review the document. The signed agreement is still outstanding. Once
+
+00:02:55.637 --> 00:02:59.669
+AI assistant: that is completed, the package can go to the adviser. I
+
+00:02:59.669 --> 00:03:02.235
+AI assistant: will not mark your account as approved.
+
+00:03:05.760 --> 00:03:09.782
+Customer: While I am here, which investment should I choose? I would
+
+00:03:09.782 --> 00:03:13.072
+Customer: like something that earns more without taking much risk.
+
+00:03:16.597 --> 00:03:20.551
+AI assistant: Your adviser can discuss suitable options with you. I can add
+
+00:03:20.551 --> 00:03:24.506
+AI assistant: that question to the meeting notes and help collect the information
+
+00:03:24.506 --> 00:03:28.460
+AI assistant: your adviser asks for. I cannot determine a suitable investment from
+
+00:03:28.460 --> 00:03:29.179
+AI assistant: this conversation.
+
+00:03:32.704 --> 00:03:36.436
+Narrator: In the next scene, time has passed and the client has
+
+00:03:36.436 --> 00:03:40.169
+Narrator: agreed to an onboarding reminder. The assistant checks that the agreement
+
+00:03:40.169 --> 00:03:43.901
+Narrator: is still unsigned before contacting them. If it is signed or
+
+00:03:43.901 --> 00:03:46.616
+Narrator: the client has withdrawn, the reminder is cancelled.
+
+00:03:50.142 --> 00:03:54.093
+AI assistant: Your onboarding progress is saved. The service agreement is the only
+
+00:03:54.093 --> 00:03:58.045
+AI assistant: item still awaiting completion. Please use the secure portal, or contact
+
+00:03:58.045 --> 00:04:01.996
+AI assistant: the team if you would like help before deciding whether to
+
+00:04:01.996 --> 00:04:02.355
+AI assistant: sign.
+
+00:04:05.880 --> 00:04:10.744
+Narrator: After the agreement is signed, the demonstration prepares a review package:
+
+00:04:10.744 --> 00:04:15.608
+Narrator: the checklist, source documents, unresolved questions, and an activity record. The
+
+00:04:15.608 --> 00:04:20.473
+Narrator: adviser receives a notification. The assistant reports ready for review, rather
+
+00:04:20.473 --> 00:04:25.337
+Narrator: than implying that approval, compliance review, or account opening is finished.
+
+00:04:28.862 --> 00:04:32.352
+Adviser: I can see the complete documents and the client's questions in
+
+00:04:32.352 --> 00:04:35.842
+Adviser: one place. I will review them and confirm the next steps
+
+00:04:35.842 --> 00:04:36.794
+Adviser: with the client.
+
+00:04:40.320 --> 00:04:44.812
+Narrator: The trial measures completion time, missing-document follow-ups, client effort, and staff
+
+00:04:44.812 --> 00:04:49.304
+Narrator: correction work. Ask AI for Pure Public Use about a one-to-two-week
+
+00:04:49.304 --> 00:04:53.796
+Narrator: trial of a defined onboarding role, connected to the firm's approved
+
+00:04:53.796 --> 00:04:56.655
+Narrator: process, with clear access and review boundaries.

@@ -1,0 +1,1636 @@
+{
+  "date": "December 7, 2026",
+  "brand": "AI for Pure Public Use",
+  "films": [
+    {
+      "id": "01_restaurant",
+      "title": "The dinner rush, handled",
+      "role": "Restaurant order assistant",
+      "color": "#A04D31",
+      "steps": [
+        "Answer",
+        "Confirm",
+        "Follow through"
+      ],
+      "scenes": [
+        {
+          "speaker": "Narrator",
+          "title": "A busy Friday evening",
+          "speech": "The dining room is full. The kitchen is moving quickly, and the phone rings while the owner is serving a table. Here is an illustrative restaurant workflow: an AI assistant helps callers, confirms details, and follows an order through pickup. Harbor Kitchen and every customer in this story are fictional.",
+          "state": [
+            "ILLUSTRATIVE DEMO",
+            "Fictional restaurant and customers",
+            "Synthetic voices and simulated actions"
+          ],
+          "start": 0,
+          "duration": 21.148,
+          "spoken_start": 0.18,
+          "spoken_seconds": 18.695,
+          "end": 21.148,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "A familiar first question",
+          "speech": "Hi, are you still taking takeout orders? I would like something vegetarian, but I only have about thirty minutes before I need to leave.",
+          "state": [
+            "Incoming call",
+            "Takeout question",
+            "Estimated pickup needed"
+          ],
+          "start": 21.148,
+          "duration": 10.988,
+          "spoken_start": 0.18,
+          "spoken_seconds": 8.534,
+          "end": 32.136,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Use the restaurant's information",
+          "speech": "Yes, our kitchen is accepting orders. Today's menu includes tomato basil pasta and a vegetable rice bowl. The kitchen's current pickup estimate is thirty minutes. Which would you prefer?",
+          "state": [
+            "Demo kitchen: accepting orders",
+            "Approved menu loaded",
+            "Current estimate: 30 minutes"
+          ],
+          "start": 32.136,
+          "duration": 15.063,
+          "spoken_start": 0.18,
+          "spoken_seconds": 12.61,
+          "end": 47.199,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "Ingredients and preferences",
+          "speech": "Does the tomato basil pasta have eggs? And how much is it? I would like two portions, with no onions in one of them.",
+          "state": [
+            "Ingredient question",
+            "Two portions",
+            "One modification"
+          ],
+          "start": 47.199,
+          "duration": 11.261,
+          "spoken_start": 0.18,
+          "spoken_seconds": 8.807,
+          "end": 58.459,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Ask before confirming",
+          "speech": "The approved recipe lists no egg, and each portion is fourteen dollars before tax. Are there any food allergies we should tell the kitchen about, or is avoiding egg a preference?",
+          "state": [
+            "Recipe: no egg listed",
+            "Price: $14 per portion",
+            "Allergy check before confirmation"
+          ],
+          "start": 58.459,
+          "duration": 12.883,
+          "spoken_start": 0.18,
+          "spoken_seconds": 10.43,
+          "end": 71.343,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "Record the right detail",
+          "speech": "No allergies, it is just a preference. Please make one without onions. Pickup is fine. My name is Alex.",
+          "state": [
+            "Customer: Alex",
+            "No reported allergy",
+            "One portion without onions"
+          ],
+          "start": 71.343,
+          "duration": 12.21,
+          "spoken_start": 0.18,
+          "spoken_seconds": 9.757,
+          "end": 83.553,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Read the order back",
+          "speech": "That is two tomato basil pastas, one without onions, for Alex. Twenty-eight dollars before tax. Pickup is estimated for six thirty. Is that correct, and may we text you about this order and call if it remains uncollected?",
+          "state": [
+            "Order read-back",
+            "Pickup: 6:30 PM",
+            "Request permission for order updates"
+          ],
+          "start": 83.553,
+          "duration": 17.689,
+          "spoken_start": 0.18,
+          "spoken_seconds": 15.236,
+          "end": 101.242,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "Customer confirmation",
+          "speech": "Yes, that is correct. You can text me about the order, and call if you need to check when I am coming.",
+          "state": [
+            "Order confirmed by customer",
+            "Order-related updates accepted",
+            "No marketing subscription"
+          ],
+          "start": 101.242,
+          "duration": 9.573,
+          "spoken_start": 0.18,
+          "spoken_seconds": 7.12,
+          "end": 110.815,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "An action needs a receipt",
+          "speech": "In this scenario, the assistant submits the order to a connected kitchen system. It reports success only after the kitchen accepts it. A payment link, if used, comes from the restaurant's checkout system. The assistant does not ask a caller to read card details aloud.",
+          "state": [
+            "SIMULATED KITCHEN RECEIPT",
+            "Order accepted",
+            "Preparation started"
+          ],
+          "start": 110.815,
+          "duration": 19.707,
+          "spoken_start": 0.18,
+          "spoken_seconds": 17.254,
+          "end": 130.522,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "A last-minute change",
+          "speech": "Sorry, can you make both portions without onions instead? I have just checked with the other person.",
+          "state": [
+            "Change request",
+            "Kitchen status required",
+            "No automatic assumption"
+          ],
+          "start": 130.522,
+          "duration": 9.329,
+          "spoken_start": 0.18,
+          "spoken_seconds": 6.876,
+          "end": 139.851,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Check before promising",
+          "speech": "Let me check whether the kitchen can still change it. The kitchen has accepted that update: both portions without onions. Your pickup estimate is unchanged.",
+          "state": [
+            "SIMULATED CHANGE CONFIRMATION",
+            "Both portions: no onions",
+            "Pickup estimate unchanged"
+          ],
+          "start": 139.851,
+          "duration": 12.267,
+          "spoken_start": 0.18,
+          "spoken_seconds": 9.814,
+          "end": 152.118,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Thirty minutes later",
+          "speech": "Now the demonstration jumps forward thirty minutes. The kitchen has marked the order ready, but it has not been collected. The reminder is triggered by that actual order status and the agreed pickup time, rather than a timer alone.",
+          "state": [
+            "TIME JUMP: 6:30 PM",
+            "Kitchen marked READY",
+            "Not collected"
+          ],
+          "start": 152.118,
+          "duration": 16.293,
+          "spoken_start": 0.18,
+          "spoken_seconds": 13.839,
+          "end": 168.411,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "A helpful pickup text",
+          "speech": "Hi Alex, your Harbor Kitchen order is ready for pickup. Are you on your way? Please reply with your expected arrival time, or call the restaurant if your plans have changed.",
+          "state": [
+            "SIMULATED ORDER TEXT",
+            "Ready for collection",
+            "Awaiting a reply"
+          ],
+          "start": 168.411,
+          "duration": 13.332,
+          "spoken_start": 0.18,
+          "spoken_seconds": 10.878,
+          "end": 181.743,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Five minutes without a reply",
+          "speech": "Five more minutes pass. There is no reply and the order remains uncollected. Because Alex agreed to order-related contact, the demonstration places one follow-up call. A reply, collection, cancellation, or staff intervention would stop the escalation.",
+          "state": [
+            "TIME JUMP: 6:35 PM",
+            "Still uncollected",
+            "One follow-up call"
+          ],
+          "start": 181.743,
+          "duration": 19.452,
+          "spoken_start": 0.18,
+          "spoken_seconds": 16.998,
+          "end": 201.195,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "A courteous check-in",
+          "speech": "Hi Alex, this is Harbor Kitchen's AI assistant checking on your pickup order. It is ready. Are you still coming, or would you like me to let the team know about a change?",
+          "state": [
+            "SIMULATED FOLLOW-UP CALL",
+            "Ask for arrival estimate",
+            "Offer staff assistance"
+          ],
+          "start": 201.195,
+          "duration": 12.834,
+          "spoken_start": 0.18,
+          "spoken_seconds": 10.38,
+          "end": 214.029,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "Keep the team informed",
+          "speech": "I am sorry, traffic is slow. I should be there in about ten minutes. Where should I collect it when I arrive?",
+          "state": [
+            "Customer reply received",
+            "ETA: about 10 minutes",
+            "Pickup instructions requested"
+          ],
+          "start": 214.029,
+          "duration": 10.349,
+          "spoken_start": 0.18,
+          "spoken_seconds": 7.895,
+          "end": 224.377,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Close the loop",
+          "speech": "Thank you. Collect it at the pickup counter by the entrance. I have added your arrival estimate to the order and notified the team. There will not be another automatic reminder for this order.",
+          "state": [
+            "SIMULATED STAFF UPDATE",
+            "Arrival estimate recorded",
+            "Further reminders stopped"
+          ],
+          "start": 224.377,
+          "duration": 14.405,
+          "spoken_start": 0.18,
+          "spoken_seconds": 11.951,
+          "end": 238.782,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "When an allergy is involved",
+          "speech": "A different caller reports an egg allergy. A recipe showing no egg does not establish that preparation avoids cross-contact. In that branch, the assistant alerts the kitchen and waits for an authorized answer before confirming suitability. It never invents an allergen-free guarantee.",
+          "state": [
+            "ALTERNATE CUSTOMER",
+            "Allergy flagged for kitchen",
+            "Suitability remains unconfirmed"
+          ],
+          "start": 238.782,
+          "duration": 20.387,
+          "spoken_start": 0.18,
+          "spoken_seconds": 17.934,
+          "end": 259.169,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "More everyday questions",
+          "speech": "The same role can be configured for opening hours, the address, delivery coverage, sold-out items, and order status. Delivery requires a connected dispatch service. Changes, refunds, unusual requests, and unanswered follow-ups go to staff under the restaurant's chosen rules.",
+          "state": [
+            "Menu and location questions",
+            "Delivery only with a connected service",
+            "Exceptions go to staff"
+          ],
+          "start": 259.169,
+          "duration": 20.502,
+          "spoken_start": 0.18,
+          "spoken_seconds": 18.048,
+          "end": 279.671,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "A focused trial",
+          "speech": "The value to measure is practical: accurate orders, fewer interrupted staff tasks, and fewer forgotten pickups. Start with one restaurant's approved menu and order system. Ask AI for Pure Public Use about a scoped one-to-two-week trial, then review the results before choosing a subscription.",
+          "state": [
+            "Choose one role",
+            "Agree the trial scope",
+            "Measure the outcome"
+          ],
+          "start": 279.671,
+          "duration": 20.329,
+          "spoken_start": 0.18,
+          "spoken_seconds": 17.876,
+          "end": 300.0,
+          "voice": "en-US-AriaNeural"
+        }
+      ],
+      "word_count": 644,
+      "target_seconds": 300,
+      "disclosure": "Illustrative workflow. Fictional data, synthetic voices and simulated actions. Not a recording of deployed integrations.",
+      "duration": 300.0
+    },
+    {
+      "id": "02_spa",
+      "title": "A calmer front desk",
+      "role": "Spa reception assistant",
+      "color": "#2F6C61",
+      "steps": [
+        "Guide",
+        "Schedule",
+        "Follow up"
+      ],
+      "scenes": [
+        {
+          "speaker": "Narrator",
+          "title": "The treatment room stays calm",
+          "speech": "A therapist is with a client when the phone rings. A receptionist is helping someone at the desk. In this illustrative spa workflow, the AI handles routine questions and follows a booking through reminders and a courteous late-arrival check. Willow Spa and its clients are fictional.",
+          "state": [
+            "ILLUSTRATIVE DEMO",
+            "Fictional spa and customers",
+            "Synthetic voices and simulated actions"
+          ],
+          "start": 0,
+          "duration": 20.116,
+          "spoken_start": 0.18,
+          "spoken_seconds": 17.247,
+          "end": 20.116,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "Help me choose",
+          "speech": "Hi, I have a busy week and would love something relaxing. I have about an hour. Would a massage or a facial make more sense?",
+          "state": [
+            "New customer inquiry",
+            "About one hour available",
+            "Relaxation preference"
+          ],
+          "start": 20.116,
+          "duration": 12.051,
+          "spoken_start": 0.18,
+          "spoken_seconds": 9.182,
+          "end": 32.167,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "A useful first question",
+          "speech": "Both can fit. A Swedish massage focuses on full-body relaxation, while a facial focuses on your skin. Would you prefer a body treatment or something for your face?",
+          "state": [
+            "Approved service descriptions",
+            "One helpful choice",
+            "No long menu recital"
+          ],
+          "start": 32.167,
+          "duration": 13.565,
+          "spoken_start": 0.18,
+          "spoken_seconds": 10.696,
+          "end": 45.733,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "A treatment that fits",
+          "speech": "A body treatment sounds good. What is the difference between Swedish and deep tissue? I do not want very firm pressure.",
+          "state": [
+            "Body treatment preferred",
+            "Gentler pressure requested",
+            "Compare two services"
+          ],
+          "start": 45.733,
+          "duration": 11.58,
+          "spoken_start": 0.18,
+          "spoken_seconds": 8.71,
+          "end": 57.313,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Clear service guidance",
+          "speech": "Swedish massage uses flowing strokes with light to medium pressure. Deep tissue is more focused and firmer. Based on the gentler treatment you described, Swedish sounds like the closer fit. Would you like the available times?",
+          "state": [
+            "Swedish: lighter pressure",
+            "Deep tissue: firmer pressure",
+            "Customer preference retained"
+          ],
+          "start": 57.313,
+          "duration": 16.873,
+          "spoken_start": 0.18,
+          "spoken_seconds": 14.004,
+          "end": 74.186,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "Price and availability",
+          "speech": "Yes, please. How much is sixty minutes, and is there a time tomorrow afternoon? I would prefer around two.",
+          "state": [
+            "Price requested",
+            "Sixty-minute service",
+            "Tomorrow afternoon"
+          ],
+          "start": 74.186,
+          "duration": 11.45,
+          "spoken_start": 0.18,
+          "spoken_seconds": 8.581,
+          "end": 85.636,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Read a connected calendar",
+          "speech": "In this sample menu it is eighty-five dollars. The demonstration calendar has two o'clock and three thirty available. Which would you like? I will check again before confirming it.",
+          "state": [
+            "DEMO CALENDAR",
+            "2:00 PM available",
+            "3:30 PM available"
+          ],
+          "start": 85.636,
+          "duration": 14.615,
+          "spoken_start": 0.18,
+          "spoken_seconds": 11.746,
+          "end": 100.251,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "Confirm the details",
+          "speech": "Two o'clock, please. My name is Jamie. Can you send me a reminder so I do not forget?",
+          "state": [
+            "Customer: Jamie",
+            "Select 2:00 PM",
+            "Reminder requested"
+          ],
+          "start": 100.251,
+          "duration": 10.238,
+          "spoken_start": 0.18,
+          "spoken_seconds": 7.369,
+          "end": 110.489,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Confirm only after saving",
+          "speech": "Your sixty-minute Swedish massage is confirmed for tomorrow at two. May we use your number for appointment reminders and a brief call if you are running late? You can decline those updates.",
+          "state": [
+            "SIMULATED BOOKING RECEIPT",
+            "Tomorrow at 2:00 PM",
+            "Ask about appointment contact"
+          ],
+          "start": 110.489,
+          "duration": 13.765,
+          "spoken_start": 0.18,
+          "spoken_seconds": 10.896,
+          "end": 124.254,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "Respect the client's preference",
+          "speech": "Yes, reminders and a call about that appointment are fine. Where should I go when I arrive?",
+          "state": [
+            "Appointment contact accepted",
+            "Arrival instructions requested",
+            "No marketing consent implied"
+          ],
+          "start": 124.254,
+          "duration": 9.243,
+          "spoken_start": 0.18,
+          "spoken_seconds": 6.374,
+          "end": 133.498,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Make arrival easy",
+          "speech": "Come to the reception desk at Willow Spa. Your confirmation includes the location link and arrival instructions. Please use the rescheduling link or contact the spa if your plans change.",
+          "state": [
+            "SIMULATED CONFIRMATION",
+            "Location and arrival instructions",
+            "Rescheduling route included"
+          ],
+          "start": 133.498,
+          "duration": 14.23,
+          "spoken_start": 0.18,
+          "spoken_seconds": 11.361,
+          "end": 147.728,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Before the appointment",
+          "speech": "The demonstration jumps to the reminder window chosen by the spa. The message uses the confirmed appointment details. If the client has cancelled, rescheduled, or opted out, the old reminder is suppressed rather than sent anyway.",
+          "state": [
+            "TIME JUMP: BEFORE VISIT",
+            "Booking status checked",
+            "Contact preference checked"
+          ],
+          "start": 147.728,
+          "duration": 17.0,
+          "spoken_start": 0.18,
+          "spoken_seconds": 14.131,
+          "end": 164.728,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "A concise reminder",
+          "speech": "Hi Jamie, a reminder about your sixty-minute Swedish massage tomorrow at two at Willow Spa. Please reply if you need help, or use your confirmation link to request a change.",
+          "state": [
+            "SIMULATED REMINDER TEXT",
+            "Correct service and time",
+            "A clear response route"
+          ],
+          "start": 164.728,
+          "duration": 13.314,
+          "spoken_start": 0.18,
+          "spoken_seconds": 10.444,
+          "end": 178.041,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Five minutes after the start",
+          "speech": "The next scene is five minutes after the appointment start. The client is not marked as arrived. The assistant checks the front desk's status before sending a polite message. A stale check-in status should not trigger an unnecessary call.",
+          "state": [
+            "TIME JUMP: 2:05 PM",
+            "Arrival status checked",
+            "Client not checked in"
+          ],
+          "start": 178.041,
+          "duration": 17.793,
+          "spoken_start": 0.18,
+          "spoken_seconds": 14.924,
+          "end": 195.835,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "A considerate late text",
+          "speech": "Hi Jamie, we are looking forward to seeing you at Willow Spa. Your appointment was at two. Are you on your way? Please let us know your expected arrival time.",
+          "state": [
+            "SIMULATED LATE-ARRIVAL TEXT",
+            "Ask for ETA",
+            "Staff can intervene"
+          ],
+          "start": 195.835,
+          "duration": 13.503,
+          "spoken_start": 0.18,
+          "spoken_seconds": 10.634,
+          "end": 209.338,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Another five minutes pass",
+          "speech": "There is still no reply five minutes later, and the client has not arrived. Under the contact preference in this example, the assistant makes one call. It does not keep calling indefinitely or promise an appointment extension without staff approval.",
+          "state": [
+            "TIME JUMP: 2:10 PM",
+            "No reply and no check-in",
+            "One follow-up call"
+          ],
+          "start": 209.338,
+          "duration": 17.449,
+          "spoken_start": 0.18,
+          "spoken_seconds": 14.58,
+          "end": 226.787,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Ask, then inform the team",
+          "speech": "Hi Jamie, this is Willow Spa's AI assistant checking on your appointment. Are you still able to come? I can pass your expected arrival time to the front desk.",
+          "state": [
+            "SIMULATED FOLLOW-UP CALL",
+            "Ask about arrival",
+            "No promise to extend treatment"
+          ],
+          "start": 226.787,
+          "duration": 12.856,
+          "spoken_start": 0.18,
+          "spoken_seconds": 9.987,
+          "end": 239.643,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "A useful answer",
+          "speech": "I am parking now. I will be inside in about three minutes. Sorry for the delay.",
+          "state": [
+            "Client response received",
+            "ETA: 3 minutes",
+            "Stop automatic follow-ups"
+          ],
+          "start": 239.643,
+          "duration": 9.47,
+          "spoken_start": 0.18,
+          "spoken_seconds": 6.601,
+          "end": 249.113,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Staff keep the final say",
+          "speech": "Thank you. I have let reception know, and I will stop the reminders. The team will confirm how much treatment time is available when you arrive.",
+          "state": [
+            "SIMULATED STAFF NOTIFICATION",
+            "Client is parking",
+            "Reception manages the schedule"
+          ],
+          "start": 249.113,
+          "duration": 11.824,
+          "spoken_start": 0.18,
+          "spoken_seconds": 8.954,
+          "end": 260.936,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "The service behind the voice",
+          "speech": "The useful work continues beyond the conversation: approved answers, a saved booking, a reminder, a checked arrival status, and a clear staff update. A trial can measure reception time, booking accuracy, and missed appointments. It complements the booking tools the spa chooses to keep, wherever supported connections are available.",
+          "state": [
+            "Defined booking integration",
+            "Measure time and accuracy",
+            "Review results before subscribing"
+          ],
+          "start": 260.936,
+          "duration": 22.823,
+          "spoken_start": 0.18,
+          "spoken_seconds": 19.954,
+          "end": 283.76,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Try one job first",
+          "speech": "Ask AI for Pure Public Use about a one-to-two-week trial of a clearly defined reception role. The integration and contact rules are agreed with the business first. Then decide whether the observed value makes it a good fit.",
+          "state": [
+            "Choose the reception role",
+            "Agree tools and contact rules",
+            "Try, measure, decide"
+          ],
+          "start": 283.76,
+          "duration": 16.24,
+          "spoken_start": 0.18,
+          "spoken_seconds": 13.371,
+          "end": 300.0,
+          "voice": "en-US-AriaNeural"
+        }
+      ],
+      "word_count": 634,
+      "target_seconds": 300,
+      "disclosure": "Illustrative workflow. Fictional data, synthetic voices and simulated actions. Not a recording of deployed integrations.",
+      "duration": 300.0
+    },
+    {
+      "id": "03_legal",
+      "title": "More preparation. Less chasing.",
+      "role": "Legal intake and document assistant",
+      "color": "#405574",
+      "steps": [
+        "Identify",
+        "Organize",
+        "Prepare"
+      ],
+      "scenes": [
+        {
+          "speaker": "Narrator",
+          "title": "The work surrounding a case",
+          "speech": "A small law firm spends time answering routine status questions, chasing documents, and turning scattered notes into something a lawyer can use. This illustrative workflow follows one client from a phone call to a review-ready file. Oakbridge Legal and every document in this story are fictional.",
+          "state": [
+            "ILLUSTRATIVE DEMO",
+            "Fictional firm and case",
+            "Synthetic voices and simulated actions"
+          ],
+          "start": 0,
+          "duration": 21.386,
+          "spoken_start": 0.18,
+          "spoken_seconds": 17.675,
+          "end": 21.386,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "An existing client calls",
+          "speech": "Hi, this is Taylor. I sent some documents yesterday about my lease. Can you tell me whether the lawyer received them and what else you need?",
+          "state": [
+            "Incoming client call",
+            "Document receipt question",
+            "Identity not yet verified"
+          ],
+          "start": 21.386,
+          "duration": 13.589,
+          "spoken_start": 0.18,
+          "spoken_seconds": 9.879,
+          "end": 34.975,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Verify before sharing",
+          "speech": "I can help with that. Please complete the firm's secure verification step first. Once you are verified, I can check the information this assistant is authorized to access for your matter.",
+          "state": [
+            "Verification required",
+            "Caller ID alone is insufficient",
+            "No case details disclosed"
+          ],
+          "start": 34.975,
+          "duration": 15.073,
+          "spoken_start": 0.18,
+          "spoken_seconds": 11.362,
+          "end": 50.048,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "The right file, with permission",
+          "speech": "The demonstration shows verification completed. Only then does the assistant retrieve the permitted matter record. It uses that record and approved staff updates, rather than assuming a familiar name or telephone number proves the caller's identity.",
+          "state": [
+            "SIMULATED VERIFIED SESSION",
+            "Authorized matter selected",
+            "Access limited to this client"
+          ],
+          "start": 50.048,
+          "duration": 18.411,
+          "spoken_start": 0.18,
+          "spoken_seconds": 14.701,
+          "end": 68.459,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "A practical status answer",
+          "speech": "I can see the lease and the photos you uploaded. The intake checklist still needs the notice you mentioned and the date you received it. Would you like the secure upload link?",
+          "state": [
+            "Demo file: lease and photos received",
+            "Missing item: notice",
+            "Missing detail: date received"
+          ],
+          "start": 68.459,
+          "duration": 13.526,
+          "spoken_start": 0.18,
+          "spoken_seconds": 9.816,
+          "end": 81.986,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "Make the next step easy",
+          "speech": "Yes. The notice is a picture on my phone. Is that enough, and do I need to send all the pages of the lease again?",
+          "state": [
+            "Phone photo available",
+            "Question about completeness",
+            "Avoid duplicate paperwork"
+          ],
+          "start": 81.986,
+          "duration": 12.588,
+          "spoken_start": 0.18,
+          "spoken_seconds": 8.877,
+          "end": 94.573,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Explain the upload clearly",
+          "speech": "A clear image of every page of the notice is useful. Keep the edges visible and include the reverse side if it has text. Your lease is already received, so there is no need to resend it unless the team asks.",
+          "state": [
+            "Secure upload route",
+            "All notice pages requested",
+            "No duplicate lease request"
+          ],
+          "start": 94.573,
+          "duration": 16.124,
+          "spoken_start": 0.18,
+          "spoken_seconds": 12.413,
+          "end": 110.697,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "From an image to usable information",
+          "speech": "After the fictional notice arrives, the assistant extracts readable text, document dates, and named parties. Each extracted fact links back to its source page. An unclear date is flagged for confirmation. It is not silently filled in or treated as a reliable deadline.",
+          "state": [
+            "SIMULATED DOCUMENT PROCESSING",
+            "Text and source pages linked",
+            "Unclear date flagged"
+          ],
+          "start": 110.697,
+          "duration": 21.388,
+          "spoken_start": 0.18,
+          "spoken_seconds": 17.678,
+          "end": 132.085,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Check the uncertain detail",
+          "speech": "The date on the second page is difficult to read. Could you upload a clearer image or tell the team what it says? I have marked it as unconfirmed in the file.",
+          "state": [
+            "Uncertain text remains unconfirmed",
+            "Client clarification requested",
+            "Source image preserved"
+          ],
+          "start": 132.085,
+          "duration": 12.998,
+          "spoken_start": 0.18,
+          "spoken_seconds": 9.288,
+          "end": 145.083,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "A question for the lawyer",
+          "speech": "Does this mean I have a strong case? Can you tell me what I should do about the notice?",
+          "state": [
+            "Client asks for legal judgment",
+            "Professional review required",
+            "Preserve the question"
+          ],
+          "start": 145.083,
+          "duration": 9.258,
+          "spoken_start": 0.18,
+          "spoken_seconds": 5.547,
+          "end": 154.341,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Keep the lawyer involved",
+          "speech": "Your lawyer needs to assess that. I can organize the documents and send your question to the team. I can also help arrange a discussion using the firm's approved scheduling process.",
+          "state": [
+            "Question routed to lawyer",
+            "No legal conclusion generated",
+            "Approved scheduling route"
+          ],
+          "start": 154.341,
+          "duration": 14.593,
+          "spoken_start": 0.18,
+          "spoken_seconds": 10.882,
+          "end": 168.933,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Prepare the work for review",
+          "speech": "On the staff side, the assistant prepares a factual chronology, a list of missing information, and a draft acknowledgement using the firm's template. The document is marked draft. Extracted facts remain traceable to the original files so the reviewer can check them quickly.",
+          "state": [
+            "SIMULATED STAFF WORKSPACE",
+            "Chronology and missing-item list",
+            "Draft acknowledgement prepared"
+          ],
+          "start": 168.933,
+          "duration": 20.087,
+          "spoken_start": 0.18,
+          "spoken_seconds": 16.377,
+          "end": 189.021,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Lawyer",
+          "title": "A focused drafting request",
+          "speech": "Prepare a short acknowledgement that we received the lease and photos. List the notice as still needing a clearer second page. Do not advise the client on the merits or send the draft yet.",
+          "state": [
+            "Staff instruction",
+            "Use approved template",
+            "Draft only"
+          ],
+          "start": 189.021,
+          "duration": 15.2,
+          "spoken_start": 0.18,
+          "spoken_seconds": 11.49,
+          "end": 204.221,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Deliver an editable draft",
+          "speech": "The draft is ready for your review. It confirms the received documents, requests a clearer notice image, and includes the client's question for discussion. Nothing has been sent to the client.",
+          "state": [
+            "SIMULATED DRAFT READY",
+            "Editable document",
+            "Not sent"
+          ],
+          "start": 204.221,
+          "duration": 15.438,
+          "spoken_start": 0.18,
+          "spoken_seconds": 11.728,
+          "end": 219.659,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Approval is a real step",
+          "speech": "The lawyer checks the facts, changes the wording, and approves the final message. In this illustrated workflow, a connected delivery service returns a receipt before the matter record says sent. If delivery fails, the team sees an exception rather than a false success.",
+          "state": [
+            "SIMULATED REVIEW AND APPROVAL",
+            "Delivery receipt required",
+            "Failures remain visible"
+          ],
+          "start": 219.659,
+          "duration": 19.795,
+          "spoken_start": 0.18,
+          "spoken_seconds": 16.085,
+          "end": 239.454,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "A different type of caller",
+          "speech": "Hello, I am a new client. Can I explain what happened and book a consultation?",
+          "state": [
+            "New-client inquiry",
+            "No existing matter access",
+            "Intake starts separately"
+          ],
+          "start": 239.454,
+          "duration": 9.461,
+          "spoken_start": 0.18,
+          "spoken_seconds": 5.75,
+          "end": 248.915,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "A careful new-client intake",
+          "speech": "I can collect the basic information the firm requests and pass it to the intake team. They will confirm whether the firm can assist before a consultation or representation is agreed.",
+          "state": [
+            "Firm-defined intake questions",
+            "Team acceptance required",
+            "No promise of representation"
+          ],
+          "start": 248.915,
+          "duration": 14.108,
+          "spoken_start": 0.18,
+          "spoken_seconds": 10.397,
+          "end": 263.023,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "A measurable role",
+          "speech": "The trial measures completed intake packages, preparation time, document accuracy, and the amount of correction the lawyer needs. It should make the surrounding administration easier while the firm's professionals retain judgment, client acceptance, and final approval.",
+          "state": [
+            "Intake completeness",
+            "Preparation and correction time",
+            "Professional review retained"
+          ],
+          "start": 263.023,
+          "duration": 19.35,
+          "spoken_start": 0.18,
+          "spoken_seconds": 15.64,
+          "end": 282.373,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "A practical first trial",
+          "speech": "Ask AI for Pure Public Use about a one-to-two-week trial on one intake or document-preparation workflow. Use agreed permissions, templates, and review steps. Evaluate the work with the team before expanding the role.",
+          "state": [
+            "Choose one workflow",
+            "Agree access and review",
+            "Try, measure, decide"
+          ],
+          "start": 282.373,
+          "duration": 17.627,
+          "spoken_start": 0.18,
+          "spoken_seconds": 13.916,
+          "end": 300.0,
+          "voice": "en-US-AriaNeural"
+        }
+      ],
+      "word_count": 628,
+      "target_seconds": 300,
+      "disclosure": "Illustrative workflow. Fictional data, synthetic voices and simulated actions. Not a recording of deployed integrations.",
+      "duration": 300.0
+    },
+    {
+      "id": "04_finance",
+      "title": "A smoother start for every client",
+      "role": "Financial-services onboarding assistant",
+      "color": "#315F7B",
+      "steps": [
+        "Guide",
+        "Check",
+        "Hand over"
+      ],
+      "scenes": [
+        {
+          "speaker": "Narrator",
+          "title": "The paperwork before the relationship",
+          "speech": "A client is ready to work with a financial-services firm, but onboarding stalls across forms, emails, and missing attachments. This illustrative workflow shows an assistant guiding the process into a complete review package. Northline Advisory, its clients, and all records shown here are fictional.",
+          "state": [
+            "ILLUSTRATIVE DEMO",
+            "Fictional advisory firm and client",
+            "Synthetic voices and simulated actions"
+          ],
+          "start": 0,
+          "duration": 21.757,
+          "spoken_start": 0.18,
+          "spoken_seconds": 18.232,
+          "end": 21.757,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "A client needs a starting point",
+          "speech": "Hi, I started your onboarding form but was not sure what to upload. Can somebody walk me through it? I do not want to send the wrong documents.",
+          "state": [
+            "Onboarding in progress",
+            "Client needs guidance",
+            "No sensitive details in ordinary chat"
+          ],
+          "start": 21.757,
+          "duration": 13.668,
+          "spoken_start": 0.18,
+          "spoken_seconds": 10.142,
+          "end": 35.425,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Start in the secure workspace",
+          "speech": "Yes. Open the firm's secure onboarding page and complete its verification step. I can explain the approved checklist there and help you see what is still missing. Please do not read passwords or account numbers aloud.",
+          "state": [
+            "Secure onboarding portal",
+            "Verification before record access",
+            "Checklist-based guidance"
+          ],
+          "start": 35.425,
+          "duration": 17.247,
+          "spoken_start": 0.18,
+          "spoken_seconds": 13.722,
+          "end": 52.672,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "A checklist for this service",
+          "speech": "After verification, the demonstration loads the checklist for the selected service. Different services may need different documents. The assistant does not invent requirements or ask every client for the same sensitive information without a defined purpose.",
+          "state": [
+            "SIMULATED VERIFIED SESSION",
+            "Service-specific checklist",
+            "Purpose-limited collection"
+          ],
+          "start": 52.672,
+          "duration": 18.887,
+          "spoken_start": 0.18,
+          "spoken_seconds": 15.362,
+          "end": 71.559,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "One manageable step at a time",
+          "speech": "Your profile form is complete. The checklist still asks for the signed service agreement and the statement you selected for adviser review. You can upload them through this page. Which would you like to do first?",
+          "state": [
+            "Profile complete",
+            "Agreement missing",
+            "Selected statement missing"
+          ],
+          "start": 71.559,
+          "duration": 16.335,
+          "spoken_start": 0.18,
+          "spoken_seconds": 12.809,
+          "end": 87.893,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "Explain the task simply",
+          "speech": "I have the statement as a PDF. Do you need the whole document, or just the page with the balance? And where do I sign the agreement?",
+          "state": [
+            "Client has PDF",
+            "Completeness question",
+            "Signing guidance requested"
+          ],
+          "start": 87.893,
+          "duration": 13.123,
+          "spoken_start": 0.18,
+          "spoken_seconds": 9.597,
+          "end": 101.016,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Use the firm's instructions",
+          "speech": "This checklist asks for every page of the statement so the adviser can review the full document. The agreement has a marked signature field in the secure signing page. I can show you the step, but the decision to sign is yours.",
+          "state": [
+            "Approved upload instructions",
+            "All required pages",
+            "Client controls signature"
+          ],
+          "start": 101.016,
+          "duration": 16.889,
+          "spoken_start": 0.18,
+          "spoken_seconds": 13.364,
+          "end": 117.905,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Check completeness, not eligibility",
+          "speech": "The fictional client uploads a statement. The assistant checks whether the file opens, whether the listed pages are present, and whether the requested period is included. Those checks prepare the package for review; they do not approve an account or decide which products suit the client.",
+          "state": [
+            "SIMULATED FILE CHECK",
+            "Readable file and page count",
+            "No account approval"
+          ],
+          "start": 117.905,
+          "duration": 20.29,
+          "spoken_start": 0.18,
+          "spoken_seconds": 16.765,
+          "end": 138.196,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Catch a missing page early",
+          "speech": "The printed page labels appear to show pages one and three. Please check whether page two is missing, and upload the complete statement if you have it. Your progress is saved, so you do not need to start again.",
+          "state": [
+            "Printed labels: pages 1 and 3",
+            "Possible missing page 2",
+            "Client confirmation requested"
+          ],
+          "start": 138.196,
+          "duration": 16.0,
+          "spoken_start": 0.18,
+          "spoken_seconds": 12.475,
+          "end": 154.196,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "Avoid another round of chasing",
+          "speech": "That makes sense. I uploaded the wrong copy. Here is the complete file. Can you tell me whether anything else is missing now?",
+          "state": [
+            "Replacement file uploaded",
+            "Completeness recheck",
+            "Client asks for status"
+          ],
+          "start": 154.196,
+          "duration": 13.196,
+          "spoken_start": 0.18,
+          "spoken_seconds": 9.671,
+          "end": 167.392,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Show a clear status",
+          "speech": "The expected page labels are now present; the adviser still needs to review the document. The signed agreement is still outstanding. Once that is completed, the package can go to the adviser. I will not mark your account as approved.",
+          "state": [
+            "Expected page labels present",
+            "Agreement awaiting signature",
+            "Adviser review remains"
+          ],
+          "start": 167.392,
+          "duration": 18.188,
+          "spoken_start": 0.18,
+          "spoken_seconds": 14.663,
+          "end": 185.58,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "A financial question appears",
+          "speech": "While I am here, which investment should I choose? I would like something that earns more without taking much risk.",
+          "state": [
+            "Client asks for a recommendation",
+            "Adviser discussion needed",
+            "Question recorded"
+          ],
+          "start": 185.58,
+          "duration": 10.837,
+          "spoken_start": 0.18,
+          "spoken_seconds": 7.312,
+          "end": 196.417,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Prepare the adviser conversation",
+          "speech": "Your adviser can discuss suitable options with you. I can add that question to the meeting notes and help collect the information your adviser asks for. I cannot determine a suitable investment from this conversation.",
+          "state": [
+            "Question added to review notes",
+            "No investment selected",
+            "Adviser retains the decision"
+          ],
+          "start": 196.417,
+          "duration": 16.107,
+          "spoken_start": 0.18,
+          "spoken_seconds": 12.582,
+          "end": 212.524,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "A reminder with a stopping condition",
+          "speech": "In the next scene, time has passed and the client has agreed to an onboarding reminder. The assistant checks that the agreement is still unsigned before contacting them. If it is signed or the client has withdrawn, the reminder is cancelled.",
+          "state": [
+            "TIME JUMP",
+            "Preference and status checked",
+            "No reminder after completion"
+          ],
+          "start": 212.524,
+          "duration": 17.438,
+          "spoken_start": 0.18,
+          "spoken_seconds": 13.912,
+          "end": 229.962,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "A concise reminder",
+          "speech": "Your onboarding progress is saved. The service agreement is the only item still awaiting completion. Please use the secure portal, or contact the team if you would like help before deciding whether to sign.",
+          "state": [
+            "SIMULATED REMINDER",
+            "One remaining item",
+            "Human assistance available"
+          ],
+          "start": 229.962,
+          "duration": 15.738,
+          "spoken_start": 0.18,
+          "spoken_seconds": 12.213,
+          "end": 245.7,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "A clean handover",
+          "speech": "After the agreement is signed, the demonstration prepares a review package: the checklist, source documents, unresolved questions, and an activity record. The adviser receives a notification. The assistant reports ready for review, rather than implying that approval, compliance review, or account opening is finished.",
+          "state": [
+            "SIMULATED REVIEW PACKAGE",
+            "Documents and questions organized",
+            "Ready for adviser review"
+          ],
+          "start": 245.7,
+          "duration": 22.982,
+          "spoken_start": 0.18,
+          "spoken_seconds": 19.457,
+          "end": 268.682,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Adviser",
+          "title": "A clearer starting point",
+          "speech": "I can see the complete documents and the client's questions in one place. I will review them and confirm the next steps with the client.",
+          "state": [
+            "Adviser receives package",
+            "Professional review starts",
+            "Next steps remain with staff"
+          ],
+          "start": 268.682,
+          "duration": 11.458,
+          "spoken_start": 0.18,
+          "spoken_seconds": 7.932,
+          "end": 280.14,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Measure a better process",
+          "speech": "The trial measures completion time, missing-document follow-ups, client effort, and staff correction work. Ask AI for Pure Public Use about a one-to-two-week trial of a defined onboarding role, connected to the firm's approved process, with clear access and review boundaries.",
+          "state": [
+            "Completion time and missing items",
+            "Defined onboarding workflow",
+            "Try, measure, decide"
+          ],
+          "start": 280.14,
+          "duration": 19.86,
+          "spoken_start": 0.18,
+          "spoken_seconds": 16.335,
+          "end": 300.0,
+          "voice": "en-US-AriaNeural"
+        }
+      ],
+      "word_count": 627,
+      "target_seconds": 300,
+      "disclosure": "Illustrative workflow. Fictional data, synthetic voices and simulated actions. Not a recording of deployed integrations.",
+      "duration": 300.0
+    },
+    {
+      "id": "05_marketing",
+      "title": "From a business idea to a campaign",
+      "role": "Marketing operations assistant",
+      "color": "#74526E",
+      "steps": [
+        "Create",
+        "Approve",
+        "Measure"
+      ],
+      "scenes": [
+        {
+          "speaker": "Narrator",
+          "title": "The owner has something to say",
+          "speech": "A restaurant has a weekday special. A spa has appointment openings. A professional firm has useful information to share. The owner wants consistent marketing but has little time to plan, write, publish, and follow up. This illustrative workflow turns one approved brief into a measurable campaign.",
+          "state": [
+            "ILLUSTRATIVE DEMO",
+            "Fictional businesses and campaign",
+            "Synthetic voices and simulated actions"
+          ],
+          "start": 0,
+          "duration": 22.196,
+          "spoken_start": 0.18,
+          "spoken_seconds": 19.765,
+          "end": 22.196,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Owner",
+          "title": "A concrete campaign brief",
+          "speech": "We have several facial appointments available next Tuesday. Help me prepare a friendly social post and an email for existing customers who agreed to receive marketing. I want people to ask about those openings.",
+          "state": [
+            "Fictional spa campaign",
+            "Next Tuesday availability",
+            "Consented marketing audience"
+          ],
+          "start": 22.196,
+          "duration": 16.943,
+          "spoken_start": 0.18,
+          "spoken_seconds": 14.513,
+          "end": 39.139,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Get the important facts first",
+          "speech": "Which facial should we feature, is there an approved offer, and where should inquiries go? I will use those details and send you drafts before anything is published.",
+          "state": [
+            "Service and offer required",
+            "Inquiry destination required",
+            "Draft before publication"
+          ],
+          "start": 39.139,
+          "duration": 11.562,
+          "spoken_start": 0.18,
+          "spoken_seconds": 9.132,
+          "end": 50.701,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Owner",
+          "title": "Keep the offer accurate",
+          "speech": "Feature the Express Facial. There is no discount. Use our approved photo and booking link, and keep the tone warm. Please do not imply there are only two spaces unless the calendar actually says that.",
+          "state": [
+            "Express Facial",
+            "No discount",
+            "Approved photo and booking link"
+          ],
+          "start": 50.701,
+          "duration": 17.025,
+          "spoken_start": 0.18,
+          "spoken_seconds": 14.594,
+          "end": 67.726,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Create from a reliable brief",
+          "speech": "The assistant uses the approved service description, brand style, image, and link. It produces a social caption, a short email, and a suggested publication schedule. It does not invent reviews, discounts, results, or scarcity to make the post sound more persuasive.",
+          "state": [
+            "SIMULATED DRAFT WORKSPACE",
+            "Approved facts and assets",
+            "Three campaign components"
+          ],
+          "start": 67.726,
+          "duration": 19.53,
+          "spoken_start": 0.18,
+          "spoken_seconds": 17.1,
+          "end": 87.256,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "A customer-friendly first draft",
+          "speech": "A little time for yourself next Tuesday? Our Express Facial is a thirty-minute refresh with cleansing, gentle exfoliation, and a moisturizing finish. Explore the available times through our booking link, or message the spa with a question.",
+          "state": [
+            "DRAFT CAPTION",
+            "Express Facial: 30 minutes",
+            "Owner review required"
+          ],
+          "start": 87.256,
+          "duration": 17.11,
+          "spoken_start": 0.18,
+          "spoken_seconds": 14.68,
+          "end": 104.367,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Owner",
+          "title": "Make a useful revision",
+          "speech": "That sounds good. Shorten the first sentence and make the invitation more direct. Keep the service description, and show me how it looks on a phone.",
+          "state": [
+            "Revision requested",
+            "Mobile preview",
+            "Service facts preserved"
+          ],
+          "start": 104.367,
+          "duration": 13.064,
+          "spoken_start": 0.18,
+          "spoken_seconds": 10.633,
+          "end": 117.431,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Revise without publishing",
+          "speech": "The revised opening is: Make time for a refresh next Tuesday. The mobile preview and email version are ready. Please confirm the final wording, image, audience, and publication time before I schedule them.",
+          "state": [
+            "SIMULATED MOBILE PREVIEW",
+            "Revised caption",
+            "Awaiting owner approval"
+          ],
+          "start": 117.431,
+          "duration": 15.415,
+          "spoken_start": 0.18,
+          "spoken_seconds": 12.985,
+          "end": 132.846,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Approval, then a checked action",
+          "speech": "The owner approves the specific material and schedule. In this scenario, connected publishing tools return confirmation for the social post and scheduled email. If a platform rejects an image or a connection expires, the owner sees the issue; the assistant does not report a successful publication.",
+          "state": [
+            "SIMULATED APPROVAL",
+            "Publishing receipt required",
+            "Failures go to owner"
+          ],
+          "start": 132.846,
+          "duration": 20.667,
+          "spoken_start": 0.18,
+          "spoken_seconds": 18.236,
+          "end": 153.513,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Owner",
+          "title": "Approve the actual campaign",
+          "speech": "I approve this caption, this photo, and the email to our opted-in list. Schedule them for the times shown, and flag any question that needs a staff answer.",
+          "state": [
+            "Approved content and assets",
+            "Approved audience and schedule",
+            "Staff escalation requested"
+          ],
+          "start": 153.513,
+          "duration": 13.053,
+          "spoken_start": 0.18,
+          "spoken_seconds": 10.623,
+          "end": 166.565,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Follow inquiries through",
+          "speech": "When someone responds, the assistant can answer approved service questions and guide them to the business's inquiry or booking route. It records the campaign source when available. A sensitive complaint, an uncertain claim, or a request outside the agreed role goes to staff.",
+          "state": [
+            "SIMULATED INQUIRY",
+            "Approved answers only",
+            "Attribution when available"
+          ],
+          "start": 166.565,
+          "duration": 18.878,
+          "spoken_start": 0.18,
+          "spoken_seconds": 16.448,
+          "end": 185.444,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Customer",
+          "title": "A lead has a real question",
+          "speech": "I saw your post about the facial. I have only half an hour. Is it thirty minutes, and where can I see the available appointments?",
+          "state": [
+            "Campaign inquiry",
+            "Duration question",
+            "Availability link requested"
+          ],
+          "start": 185.444,
+          "duration": 11.668,
+          "spoken_start": 0.18,
+          "spoken_seconds": 9.238,
+          "end": 197.112,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "A clear next step",
+          "speech": "Yes, the Express Facial is listed as thirty minutes. Use the spa's booking link to see available appointments. If the time you need is not there, I can show you how to contact the team.",
+          "state": [
+            "Approved duration",
+            "Connected booking route",
+            "No invented appointment availability"
+          ],
+          "start": 197.112,
+          "duration": 13.911,
+          "spoken_start": 0.18,
+          "spoken_seconds": 11.48,
+          "end": 211.022,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Adapt the approach by industry",
+          "speech": "For a restaurant, the campaign could feature an approved takeout special. For a legal firm, it could share a staff-reviewed checklist. For a financial-services firm, it could invite people to an approved educational event. Each business supplies its facts, audience, and review requirements.",
+          "state": [
+            "Restaurant: approved special",
+            "Legal: reviewed checklist",
+            "Finance: approved event"
+          ],
+          "start": 211.022,
+          "duration": 20.894,
+          "spoken_start": 0.18,
+          "spoken_seconds": 18.463,
+          "end": 231.916,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Owner",
+          "title": "Ask for outcomes, not a pile of posts",
+          "speech": "Show me what happened after the campaign. I would like to know how many useful inquiries came through and which became customers, where that can be traced.",
+          "state": [
+            "Owner requests a report",
+            "Qualified inquiries",
+            "Attributable customer outcomes"
+          ],
+          "start": 231.916,
+          "duration": 12.095,
+          "spoken_start": 0.18,
+          "spoken_seconds": 9.664,
+          "end": 244.011,
+          "voice": "en-IN-NeerjaExpressiveNeural"
+        },
+        {
+          "speaker": "AI assistant",
+          "title": "Report what is known",
+          "speech": "The demonstration report separates published posts, visits, inquiries, and confirmed outcomes. Unattributed activity is shown separately. Views alone are not counted as sales, and the report identifies which figures need staff confirmation.",
+          "state": [
+            "SIMULATED REPORT",
+            "Views, inquiries, and outcomes separated",
+            "Unknown attribution remains unknown"
+          ],
+          "start": 244.011,
+          "duration": 17.834,
+          "spoken_start": 0.18,
+          "spoken_seconds": 15.403,
+          "end": 261.844,
+          "voice": "en-US-JennyNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "A sensible value conversation",
+          "speech": "The goal is to create useful demand and reduce repetitive marketing work. Any financial example is an illustration, not a promised result. A trial should track the work saved, the qualified inquiries, and the additional contribution from confirmed sales without counting the same benefit twice.",
+          "state": [
+            "Illustrative value discussion",
+            "Measure staff time separately",
+            "Track attributable contribution"
+          ],
+          "start": 261.844,
+          "duration": 20.421,
+          "spoken_start": 0.18,
+          "spoken_seconds": 17.991,
+          "end": 282.266,
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Narrator",
+          "title": "Start with one campaign",
+          "speech": "Ask AI for Pure Public Use about a scoped one-to-two-week trial. Agree the channels, publishing permissions, review steps, and success measures. Then review the actual campaign results before choosing a subscription or expanding to more channels.",
+          "state": [
+            "One campaign and defined channels",
+            "Owner-approved publishing",
+            "Try, measure, decide"
+          ],
+          "start": 282.266,
+          "duration": 17.734,
+          "spoken_start": 0.18,
+          "spoken_seconds": 15.304,
+          "end": 300.0,
+          "voice": "en-US-AriaNeural"
+        }
+      ],
+      "word_count": 640,
+      "target_seconds": 300,
+      "disclosure": "Illustrative workflow. Fictional data, synthetic voices and simulated actions. Not a recording of deployed integrations.",
+      "duration": 300.0
+    }
+  ],
+  "release_status": "Revised animated workflow production; awaiting final QA and origin reconciliation.",
+  "voice_cast": {
+    "AI assistant": "en-US-JennyNeural",
+    "Customer": "en-IN-NeerjaExpressiveNeural",
+    "Owner": "en-IN-NeerjaExpressiveNeural",
+    "Narrator": "en-US-AriaNeural",
+    "Adviser": "en-US-AriaNeural",
+    "Lawyer": "en-US-AriaNeural"
+  }
+}

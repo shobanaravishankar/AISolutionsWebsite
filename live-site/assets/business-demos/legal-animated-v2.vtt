@@ -1,0 +1,195 @@
+WEBVTT
+
+NOTE Illustrative scenario; synthetic voices. Caption chunk timing is approximate.
+
+00:00:00.180 --> 00:00:04.407
+Narrator: A small law firm spends time answering routine status questions, chasing
+
+00:00:04.407 --> 00:00:08.633
+Narrator: documents, and turning scattered notes into something a lawyer can use.
+
+00:00:08.633 --> 00:00:12.860
+Narrator: This illustrative workflow follows one client from a phone call to
+
+00:00:12.860 --> 00:00:17.087
+Narrator: a review-ready file. Oakbridge Legal and every document in this story
+
+00:00:17.087 --> 00:00:17.855
+Narrator: are fictional.
+
+00:00:21.566 --> 00:00:25.746
+Customer: Hi, this is Taylor. I sent some documents yesterday about my
+
+00:00:25.746 --> 00:00:29.925
+Customer: lease. Can you tell me whether the lawyer received them and
+
+00:00:29.925 --> 00:00:31.445
+Customer: what else you need?
+
+00:00:35.155 --> 00:00:39.187
+AI assistant: I can help with that. Please complete the firm's secure verification
+
+00:00:39.187 --> 00:00:43.218
+AI assistant: step first. Once you are verified, I can check the information
+
+00:00:43.218 --> 00:00:46.517
+AI assistant: this assistant is authorized to access for your matter.
+
+00:00:50.228 --> 00:00:54.720
+Narrator: The demonstration shows verification completed. Only then does the assistant retrieve
+
+00:00:54.720 --> 00:00:59.212
+Narrator: the permitted matter record. It uses that record and approved staff
+
+00:00:59.212 --> 00:01:03.704
+Narrator: updates, rather than assuming a familiar name or telephone number proves
+
+00:01:03.704 --> 00:01:04.929
+Narrator: the caller's identity.
+
+00:01:08.639 --> 00:01:12.013
+AI assistant: I can see the lease and the photos you uploaded. The
+
+00:01:12.013 --> 00:01:15.388
+AI assistant: intake checklist still needs the notice you mentioned and the date
+
+00:01:15.388 --> 00:01:18.455
+AI assistant: you received it. Would you like the secure upload link?
+
+00:01:22.166 --> 00:01:26.072
+Customer: Yes. The notice is a picture on my phone. Is that
+
+00:01:26.072 --> 00:01:29.978
+Customer: enough, and do I need to send all the pages of
+
+00:01:29.978 --> 00:01:31.043
+Customer: the lease again?
+
+00:01:34.753 --> 00:01:38.083
+AI assistant: A clear image of every page of the notice is useful.
+
+00:01:38.083 --> 00:01:41.414
+AI assistant: Keep the edges visible and include the reverse side if it
+
+00:01:41.414 --> 00:01:44.744
+AI assistant: has text. Your lease is already received, so there is no
+
+00:01:44.744 --> 00:01:47.166
+AI assistant: need to resend it unless the team asks.
+
+00:01:50.877 --> 00:01:55.399
+Narrator: After the fictional notice arrives, the assistant extracts readable text, document
+
+00:01:55.399 --> 00:01:59.922
+Narrator: dates, and named parties. Each extracted fact links back to its
+
+00:01:59.922 --> 00:02:04.444
+Narrator: source page. An unclear date is flagged for confirmation. It is
+
+00:02:04.444 --> 00:02:08.555
+Narrator: not silently filled in or treated as a reliable deadline.
+
+00:02:12.265 --> 00:02:15.458
+AI assistant: The date on the second page is difficult to read. Could
+
+00:02:15.458 --> 00:02:18.650
+AI assistant: you upload a clearer image or tell the team what it
+
+00:02:18.650 --> 00:02:21.553
+AI assistant: says? I have marked it as unconfirmed in the file.
+
+00:02:25.263 --> 00:02:28.474
+Customer: Does this mean I have a strong case? Can you tell
+
+00:02:28.474 --> 00:02:30.810
+Customer: me what I should do about the notice?
+
+00:02:34.521 --> 00:02:38.382
+AI assistant: Your lawyer needs to assess that. I can organize the documents
+
+00:02:38.382 --> 00:02:42.244
+AI assistant: and send your question to the team. I can also help
+
+00:02:42.244 --> 00:02:45.403
+AI assistant: arrange a discussion using the firm's approved scheduling process.
+
+00:02:49.113 --> 00:02:53.302
+Narrator: On the staff side, the assistant prepares a factual chronology, a
+
+00:02:53.302 --> 00:02:57.492
+Narrator: list of missing information, and a draft acknowledgement using the firm's
+
+00:02:57.492 --> 00:03:01.681
+Narrator: template. The document is marked draft. Extracted facts remain traceable to
+
+00:03:01.681 --> 00:03:05.490
+Narrator: the original files so the reviewer can check them quickly.
+
+00:03:09.201 --> 00:03:12.918
+Lawyer: Prepare a short acknowledgement that we received the lease and photos.
+
+00:03:12.918 --> 00:03:16.636
+Lawyer: List the notice as still needing a clearer second page. Do
+
+00:03:16.636 --> 00:03:20.353
+Lawyer: not advise the client on the merits or send the draft
+
+00:03:20.353 --> 00:03:20.691
+Lawyer: yet.
+
+00:03:24.401 --> 00:03:28.563
+AI assistant: The draft is ready for your review. It confirms the received
+
+00:03:28.563 --> 00:03:32.724
+AI assistant: documents, requests a clearer notice image, and includes the client's question
+
+00:03:32.724 --> 00:03:36.129
+AI assistant: for discussion. Nothing has been sent to the client.
+
+00:03:39.839 --> 00:03:43.954
+Narrator: The lawyer checks the facts, changes the wording, and approves the
+
+00:03:43.954 --> 00:03:48.069
+Narrator: final message. In this illustrated workflow, a connected delivery service returns
+
+00:03:48.069 --> 00:03:52.183
+Narrator: a receipt before the matter record says sent. If delivery fails,
+
+00:03:52.183 --> 00:03:55.924
+Narrator: the team sees an exception rather than a false success.
+
+00:03:59.634 --> 00:04:03.851
+Customer: Hello, I am a new client. Can I explain what happened
+
+00:04:03.851 --> 00:04:05.384
+Customer: and book a consultation?
+
+00:04:09.095 --> 00:04:12.784
+AI assistant: I can collect the basic information the firm requests and pass
+
+00:04:12.784 --> 00:04:16.474
+AI assistant: it to the intake team. They will confirm whether the firm
+
+00:04:16.474 --> 00:04:19.492
+AI assistant: can assist before a consultation or representation is agreed.
+
+00:04:23.203 --> 00:04:27.982
+Narrator: The trial measures completed intake packages, preparation time, document accuracy, and
+
+00:04:27.982 --> 00:04:32.761
+Narrator: the amount of correction the lawyer needs. It should make the
+
+00:04:32.761 --> 00:04:37.540
+Narrator: surrounding administration easier while the firm's professionals retain judgment, client acceptance,
+
+00:04:37.540 --> 00:04:38.843
+Narrator: and final approval.
+
+00:04:42.553 --> 00:04:47.192
+Narrator: Ask AI for Pure Public Use about a one-to-two-week trial on
+
+00:04:47.192 --> 00:04:51.830
+Narrator: one intake or document-preparation workflow. Use agreed permissions, templates, and review
+
+00:04:51.830 --> 00:04:56.469
+Narrator: steps. Evaluate the work with the team before expanding the role.
